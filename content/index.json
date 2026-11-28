@@ -1,6 +1,14 @@
 {
  "diarios": [
   {
+   "date": "2026-11-28",
+   "label": "28 de noviembre de 2026",
+   "week": "2026-W48",
+   "items": 8,
+   "tension": 80,
+   "file": "content/diarios/2026-11-28.md"
+  },
+  {
    "date": "2026-11-27",
    "label": "27 de noviembre de 2026",
    "week": "2026-W48",
