@@ -1,0 +1,180 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T14:30:33.373Z",
+ "items": [
+  {
+   "title": "El Tribunal Internacional del Derecho del Mar desestima la demanda argentina sobre la explotación petrolera en Malvinas",
+   "summary": "El Tribunal Internacional del Derecho del Mar rechazó la solicitud de medidas provisionales de Argentina para frenar el proyecto petrolífero Sea Lion al norte de las islas. La corte argumentó que la petición no puede desligarse de la disputa de fondo sobre la soberanía territorial del archipiélago.",
+   "region": "América Latina / Atlántico Sur",
+   "importance": 3,
+   "source": "Global Issues"
+  },
+  {
+   "title": "Incidentes con minas en el Estrecho de Ormuz e impactos en refinerías saudíes elevan la prima de riesgo petrolera",
+   "summary": "Se reportaron nuevos incidentes con minas navales que afectaron a buques cisterna en rutas próximas al Estrecho de Ormuz, sumados a suspensiones operativas temporales en complejos refinadores como el de Jazan en Arabia Saudita tras ataques de proyectiles. Estos eventos amenazan los flujos de exportación de crudo en vísperas de la reunión ministerial de política de producción de la OPEP+.",
+   "region": "Oriente Medio",
+   "importance": 5,
+   "source": "EnergyNow"
+  },
+  {
+   "title": "La Reserva Federal entra en periodo de silencio previo a su reunión de política monetaria de diciembre",
+   "summary": "El 28 de noviembre comenzó la restricción regulatoria de comentarios públicos para los miembros de la Reserva Federal de cara a su comité del 8 y 9 de diciembre. Los inversores aguardan la decisión tras el encuentro de octubre donde dos miembros votaron a favor de subir las tasas por encima del rango actual del 3,75%–4,00%.",
+   "region": "Estados Unidos",
+   "importance": 4,
+   "source": "Market Review"
+  },
+  {
+   "title": "El BCE mantiene tono restrictivo ante el repunte de la inflación impulsado por la energía",
+   "summary": "Representantes del Banco Central Europeo advirtieron de riesgos al alza para la inflación en la eurozona y dejaron abierta la puerta a un endurecimiento adicional en la reunión del 17 de diciembre. El mercado descuenta que el encarecimiento de los combustibles siga frenando la convergencia hacia el objetivo del 2%.",
+   "region": "Europa",
+   "importance": 4,
+   "source": "Briefs Finance"
+  },
+  {
+   "title": "El rendimiento del bono del Tesoro estadounidense a 10 años escala a 4,94% por presiones inflacionarias",
+   "summary": "La tasa del bono de referencia estadounidense a 10 años cerró la semana en 4,94%, repuntando desde el 4,85% previo. El alza en los rendimientos refleja la preocupación del mercado financiero ante el traslado de los costes del crudo hacia la inflación y la perspectiva de tasas altas por más tiempo.",
+   "region": "Estados Unidos",
+   "importance": 4,
+   "source": "YCharts"
+  },
+  {
+   "title": "Las bolsas europeas recuperan terreno tras la fuerte corrección del sector tecnológico",
+   "summary": "El índice paneuropeo STOXX 600 avanzó un 1,08% hasta los 643,84 puntos, cerrando un rebote semanal de casi 3% tras el retroceso de días anteriores. Las subidas estuvieron lideradas por valores bancarios, mineros e industriales que compensaron la volatilidad en las firmas ligadas a IA.",
+   "region": "Europa",
+   "importance": 3,
+   "source": "CEO Economy"
+  },
+  {
+   "title": "Taiwán concluye elecciones locales bajo el escrutinio de Washington y Pekín",
+   "summary": "La población taiwanesa acudió a las urnas en comicios locales que renuevan alcaldías y magistraturas en 22 condados y municipios. El equilibrio entre el gobernante DPP y la oposición KMT es seguido como un barómetro de la estabilidad política en el estrecho y el rumbo hacia las elecciones presidenciales de 2028.",
+   "region": "Asia-Pacífico",
+   "importance": 4,
+   "source": "NPR"
+  },
+  {
+   "title": "Frentes activos en Ucrania registran más de 140 combates diarios y presión continua sobre depósitos energéticos",
+   "summary": "Los informes de situación en el frente ruso-ucraniano contabilizaron 146 combates y ataques con decenas de bombas guiadas y drones en la última jornada. La ofensiva cruzada sobre instalaciones de refinación y nodos logísticos continúa alimentando la tensión militar y la volatilidad energética regional.",
+   "region": "Europa del Este",
+   "importance": 4,
+   "source": "EMPR.media"
+  }
+ ],
+ "ai": [],
+ "markets": {
+  "brent": 94,
+  "wti": 83.33,
+  "ttf": 83.01,
+  "us10y": 4.94
+ },
+ "tension": 78,
+ "sources": [
+  {
+   "title": "globalissues.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA2VzGC2-QZLaYVdM8Nn1I4L9MwLE-1FXNVPxm8OrYgq2hpQ_ek6DRcbSzb5k4TNUG-vNmiWD8cOQld5q2PE2BtZO7-qsEtgnFQE6Yi-TpLAHFOY95lNWpGkrhOzb70Q=="
+  },
+  {
+   "title": "globalissues.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmylM6wt8J8tF89dNRfdYnwBS34vjqefH0UKhHkGTMWrcp83hkdD2SJdZfSyCyoIvGfV3VH-_0jM3RZmLdcxCCPJYQcTItwbwWs-ConpH67m3xm8dEyE_ikNymfcsE4Q=="
+  },
+  {
+   "title": "aa.com.tr",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN2enT1MBr2HdoNSyjjB76fQojmPZ9W6xyVDwFZsn8bKPDKcORd1fhJIylcW-jgUukFzN7E6evXxT7AAQdu3R2FmbqAG1Jb_3YLrkQdYWxM1iCOFFTYETNsEa_gBX0FrcrVzACoLStPaGJWJhJ0UK4pBr0Nq44CdGxN5y7VMovN7bqFfjSjzeU7tbIh_OEH_euoBR9iJ6zmVp4YXlx-_q_6gaxLRHlMZY="
+  },
+  {
+   "title": "energynow.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHmpPEry0OQblFJhUjM8fyqNRaXZfy4wE_GhxZmYIJ3sA-VOosdsSUcCi-7sliZdHtHCHbiA_8DimtnWd4GTMlP06knVw_DxPpO39irrb5ajN6-irLzGOKeOkMjllVMhswhAEM5jv-n_cxcbalfARrlcjY7GfQkhQA8GJdyvZAOmS4qAPTQw4B5tA4Jqp47Y9Nm1vxfkuXRUIKg1UGWwE7m8mQWec3Pkb9dAUbyxzm3ZQFbR0vPnd0F5jOG-Y="
+  },
+  {
+   "title": "marketreview.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwRCLETP1K_m752feiltRUbPgDvsJ1Ia0zBfJOlzXg0pfCVJ1vqpF6C-qHwCYtayBJk8lFn_hcuk30NIYHq_fIifb5xye8I83vLFSw6hUKhGZikCD1O-p3fYIcsbr39mdjr8L3NjXuYr0nYqTWwIfsnxc3"
+  },
+  {
+   "title": "nation.com.pk",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs9668NPk0qIb4duVBCScgytFsTAKz5RoSLzjwxcG_s7M7qAagXtWT6HaV86RBo6wnnoO6Pa8FIOdfLwlnSr1zYWyWF3rP5Lv3UOaYWVmNqIiB4QVPOBfDSyig_xXr3oCryi_nrkDwPadFh35M0eWrp-vOnGqAxMPA_5VRPptb7GSPu1GVWNflzkuhEvjOnfVOAkFvCB_3WBusCnTrw-Grwrf5rw=="
+  },
+  {
+   "title": "kpmg.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwRIroCMGQwUipciYVlRcwQtwh9KqGoZcdkd0pKrukJGZ2RRKID2nWn8E-0xGQ5xTpZGbH5Fg5Y3uOXlCDpvuGPIuRHAVf5-7oP-pvg_faa0CnTyq9h7-0UyZ2h9dzfNCvlDhnItHMbgd6pPpu3CZJpgTbICo7su5EpXVaIG5ugWiN"
+  },
+  {
+   "title": "briefs.co",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3J2Z-QX3FgWdpRAa7EQuqjR4RRHWXseGsjHv9pvFktA2cWEn0GP2kyIt8UU8b3OQyo9cBvZIO4QjRWdHPQTMSHHfDAb5zQyRCwe8jhs7FdRNtqoizENqRPpzJM0oNyNe-jALkpbtChZsbj4X_iRHikxtpEJC8DR7qVCJkfrFWc2woH_6hB3B4OKk_OOqd"
+  },
+  {
+   "title": "ycharts.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiIzJgg2Jtf7iC9nf0e5sO3IK1nveEYNCby2PvevReNPE5lVa2QrY7bqzk0VNFwft3fai1lUOozZVQuensuP-pu_iaM-S_PRx1Tv2OQqjOPaQKWQwpUMSDhjg0MSyUMP4IzQf76K13ORod"
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsbcoEKThw4FHnW2RCpdBQ78PBJ5YFhAQ5WmAVKbVE6_nPAxPryGLNcxnkTlnc1aIjYOnaaiFKJ0Ajn1H2GlUg1mARMA-5DQ99lbdMC2wIddezIt4h7aXm1pyya67BjnofBxppGlYRz0ym2wTMB44wlMt3uYN-"
+  },
+  {
+   "title": "chase.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2C1W93GOfr0iLjGvFUbCvtyJ9u8XnJLxZPzOXzICmBRtcByJ4qRIRDc32Fc588qlZid5ykIqvQLL051SnE3m26xYxqlhYC0sYP28jzaDsOn8LZ6kyF0G5G-3BJAAbxQDiBV59N7U6FnXEfaHDCHfdKe85cjMwLiSED1nMxevMhbLDRpH9dCUg8HIRb_qlmb8K2IfEdmIQqbtRa983Ic6tRbebjVGw7wx6vqNjH3FT9ys7kxtU0DVp0SJPMxEKqMGDyecIrB0l"
+  },
+  {
+   "title": "cryptobriefing.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0iaQC8y_H9FicEDvrqSDxqRr3mOLdVoUGC9aJ2XMtR9UUWZHhoJ-V-clVArg7ru51fx_xGh22g8vfBjyL5RMO2BFAFlJwle5vr1OKavcWwQesiiBoWRMEo8dAG-TKFTbmaIc54fxVfrs6YyhFDMqPIYxzvC9dKCAi3XEJlS-qcUb75tvp3gqeVKbprby0pYh8SBuyarZKg2CXaMYiiA=="
+  },
+  {
+   "title": "ceoeconomy.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTbL0cLeHMTQfPpAAfkPw2RXWHI4T4ME-Z9HF5YxlYPh3LhvX4GEh7QFJgho4IXQvY2PsAuXA_7MA77JESVdJF3lWdj-wk2IrPfrCiuMbTEfcOEtWr9yDU8MrUrgzrVydC-A80X-exN3Qp8XcGJIUvZ897lwG9ByJbxyZtKAa2ZI-4FevY13FoQWpsHrY="
+  },
+  {
+   "title": "boisestatepublicradio.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXhYEN3594q-Hd_oZi2CnIXbp851zr9hjiDqmMYJnrsfwBmpx3tRV6NXzpH4j2sRdbg_MCJk6wG_e4AhAnZM-cnKqNQvasjgiES9zwr-941dVd6dHMm57Fx9CkYBPqS2ypPDMuKzN7oyOPwX6mLZ6KCLGL9zC57vxT7IYMornKNOY9p3xMpBcoQs32JBjEHTntssENetRxB4OxomRLMrUDYSAvVGKrFe5oeCUgp8Ys-TezltKF"
+  },
+  {
+   "title": "tpr.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0nSpnyky_pNMr3IUlRLG5BQzRN1lxcmf0c4Bf8HUTIaD0vMPOM4AGDAehCtkq3PLdvvXS2dKZcF1Y260GNRc_NBdHVWi7JvAT4yTfsYNxG1Rj49BVfT6_kCSr_aYZPwmzfB66vn1CNtAxqqHXXD66sOFaBH0MxiXaZE099EmKnYraF1s3CcGRoi9Z0m6IlTMHRAzK8842awAy_DHKRaw-NCw"
+  },
+  {
+   "title": "zerofox.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdtu2NlKrL1hQ_jJHfI9wttM8jQvbhe5qutl2pZJGlgcTrzxvqNPRWZzmr0_ckD39ZKs8KM3SbrZG-hkcnZ19MQfSrsC3QoQPgRNBJEx6SnSw1YoWfkubY923gMy1qUKPShph5FN-UIFtEft5oVvlVDz5NadzfV4rec20Vy_R_7xZgO3Si"
+  },
+  {
+   "title": "empr.media",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSZ1Ltw66TvPNNH_RRNMBYqxSM1awHBkbtUW72b2CNez0bqv9Zk4pSFgV_e7n1hmwCpYi6cKG_FPBZmcCYyhPSlfKr4UB6yTOCcPAam1rCSIpIBBXfNcGB30xRnP75IJXykuwi2QlynynkkcCfUfYrrxediEz4mOqqu7anniw_ElVHfk2jhi8L2xGbD0wN6yabqjk3Zw=="
+  },
+  {
+   "title": "gramercy.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfjtwgQ9siJ3c5Z8C-SpiSoY7x0T46DmZE5SE29jZLSgLsrtr_Ut8D63xTfFLCfnqJ4z8XBb1qRicp_7U6l9DcuFnWFkS06rINJWk2kDDIEYLYNa-a8D-BMAvjgiS8v93XJcb15DVpgTigubkWV0rYP9g="
+  },
+  {
+   "title": "medium.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTHI5AtQVIPaf-ZkjzpZhyV5hs36Bwe6MBrVMdEqLkpfNnhXhVro7eylCxS7htMJsVyFpyFuDVm7rWVQNFliJv0YDhZktQQYxjL-Xx5MnWkc4v88VtA39hq_AkbSOXygGX0Eog_uPuXBThUoWIDfD2iyuBqfG1OpWIOKgniz5RSNAU0Sscvg=="
+  },
+  {
+   "title": "theguardian.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGvCJQqBoAy_wiZLl_wRH2fTvCzJAKHQu7ZKkn473k9i4Qc7c_kWytcSf-Mr0QRD9ZCZSVdEBup_04cC1WnbH0IFt_nFGPAXSGQw4vveADVyOeGCUHtJb7PLGbGeYvx02Oq8b7f5fhPXlLkWHZiFGHH2RGrkcSTxUW__cYgeXtXYpxv8xPbq6RHAmoeu7xHhWhyvB-PhQ-xgvvfA=="
+  },
+  {
+   "title": "aljazeera.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtGI6JZ3Zl7GqhatVQo8J580XgT5LHsEo6WPg33tsAE2Yct7nVj9W1NixYubi0hszM-HXvOUsgSt8s5bEK_t-_K92_2nidr5cGme_sbtVPj59VitBXgrDoQLbEy78c_xH6h7qZ71kxJnHW_VAMV_VPUgoBPICpdDX6zy_wp2jECrXbsuUOIdDb-WjTuywVWPZ7MYX_mMgPbZY="
+  },
+  {
+   "title": "fintechfutures.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNsIyLJ8PJEMi-3tW1Z3SXAc0MR1g1k7f5iBqQJUL71XQpptxGk1rbL4WCbG1b19vnTnv0xAyTX9pf_bY1YVbgCBSf8nph9R0uyNTspzuM-ivuagaFSzqlwj80Ml7cHGh5ymQmN3HVwCBUYa8x2VGWeHEarSpdzi1txEtg9L9nLluGION7sogb2y3bUx1B_7I5"
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGns4G2vP7TxILc-sHUbEYGBxUU1qgkGkmQoTJHaPQxSFnZZi0FHMJaAB8CE-4UbkpZHFHFoM2o4WvE1dmhJhdswXS3mBPPQP8Wh6uzL-ERFV6xYYUcosqqrfGdhJsc7I3-jT57tabjzbfKpIs="
+  },
+  {
+   "title": "macrotrends.net",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9GyOfNsHudR5LS1auNq0W4F0Ozgi_nd5BIbvtOpiNnka8F2dgguolhyArzGEZYp0MrsSdFvE85OFCsS3yAE9YA2PqJa-l839g9bEtCS0wEjAwfVOaVScsbephk90e5aCOXJ4aTr-Kt6GH3Xus-nhZI2_yL7oakGXsPnn7D4lB"
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_19qzT78bmSCjLctYpCZJW8xfFgnYZ1GucNgn6W6uxRcEOYshBYQ9rLMUl6P-B7TmjpeUVdTVoI5UV3CP8kIq4i5IgjSjzJMudmYZWnUlXGwWyAMlGjUsjY7ywX2La-akhDtKtZyrY59kvw=="
+  },
+  {
+   "title": "thefridaytimes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELVshtbX_hoV0KL44_HEJU0pQCGlzE8YqbH2yVZmjF90xZK-77oG7ZYFtGxhHayfNzzjotQRk-1O19szN7QvdJ_Hzb6LmpYyK6Psh5mi7cX_VWLLcIJ6KudquC3cz0ctltzc6w6zlq1ep4KaT5r7Wrk4_8DZYQ5gMV1aKWOJr5ZpSX0QEQNHhRgqGp5bVDMeb1lL925COvg3YLOX0gjC6V1wS-3L9buzO51SCneg=="
+  },
+  {
+   "title": "forbes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNTzLjX8WwkSZHpU8VVwWxaoJjlYRih6eINFSs4q3-ZZt32GYWweXk0o8fqfrWbxw5NcvbiRFJIUNcoYy1n1dLKkqZirt2oN-uwOhY47_xNilq0yWJm8ZLiHbgxg4lSDN7406ke2HDJmLYir53Y1YyH7z9i0_QwdxIb4jB-DqQxakgyiJGGQwKqtBkrfV2"
+  }
+ ]
+}
