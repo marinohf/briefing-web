@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T00:12:56.318Z",
+ "items": [
+  {
+   "title": "La Guardia Revolucionaria de Irán activa plan de respuesta en Ormuz y amenaza activos de EE. UU.",
+   "summary": "La Marina del CGRI iraní anunció la preparación de medidas de respuesta contra el bloqueo marítimo estadounidense en el golfo de Omán y el mar Arábigo, advirtiendo de posibles acciones contra infraestructuras críticas y centros de datos en Oriente Medio. La escalada de tensiones provocó un repunte intradía cercano al 5% en los precios internacionales del petróleo.",
+   "region": "Oriente Medio / Global",
+   "importance": 5,
+   "source": "TradingKey"
+  },
+  {
+   "title": "La OPEP+ estanca negociaciones y posterga acuerdo clave de cuotas de bombeo",
+   "summary": "Los miembros de la coalición OPEP+ no alcanzaron un acuerdo definitivo sobre las metas de producción tras el rechazo de Irak a la evaluación externa de su capacidad de extracción. El bloque pospuso la definición de las nuevas líneas base para el primer semestre, mientras evalúa el riesgo de un exceso de oferta global.",
+   "region": "Internacional / OPEP+",
+   "importance": 4,
+   "source": "NDTV Profit"
+  },
+  {
+   "title": "Bancos centrales perfilan subidas de tipos en diciembre ante la inflación persistente",
+   "summary": "Los mercados financieros descuentan con más de un 90% de probabilidad subidas de 25 puntos básicos por parte de la Reserva Federal y el Banco Central Europeo en sus próximas reuniones. La rigidez de los precios en los servicios y los riesgos de choque en los precios energéticos impulsan una postura restrictiva de cara al inicio de 2027.",
+   "region": "Global (EE. UU. y Eurozona)",
+   "importance": 4,
+   "source": "Admiral Markets"
+  },
+  {
+   "title": "El rendimiento del bono del Tesoro estadounidense a 10 años supera de nuevo el 5%",
+   "summary": "La rentabilidad del bono soberano de EE. UU. a 10 años trepó hasta el 5,05% tras la publicación de un índice manufacturero ISM de 55,4 y datos de vacantes de empleo (7,7 millones) que superaron las previsiones. El repunte refleja mayores expectativas de tasas restrictivas prolongadas e incrementa la presión sobre los costes hipotecarios y de crédito.",
+   "region": "Estados Unidos",
+   "importance": 4,
+   "source": "Mortgage Professional America"
+  },
+  {
+   "title": "El Congreso de EE. UU. aprueba ley bipartidista para agilizar permisos de infraestructura y energía",
+   "summary": "La Cámara de Representantes dio luz verde con 249 votos a favor a la Ley Bipartidista de Empleo y Asequibilidad Estadounidense de 2026, enviándola a la firma presidencial. La legislación reforma y recorta los plazos administrativos de revisión ambiental para facilitar la construcción de proyectos de energía, redes eléctricas y centros de datos.",
+   "region": "Estados Unidos",
+   "importance": 3,
+   "source": "Holland & Knight"
+  },
+  {
+   "title": "El gas natural europeo TTF cede a 83,66 €/MWh pero mantiene primas elevadas por escasez de GNL",
+   "summary": "El precio del contrato de referencia TTF retrocedió un 2,52% hasta los 83,66 EUR/MWh, aunque su nivel continúa casi triplicando las cotizaciones de hace un año. La interrupción de flujos marítimos de GNL desde el Golfo Pérsico mantiene a los países europeos pagando sobreprecios en el mercado spot para asegurar reservas invernales.",
+   "region": "Europa",
+   "importance": 4,
+   "source": "Trading Economics"
+  },
+  {
+   "title": "Fallece Warren Buffett a los 96 años y abre el relevo en Berkshire Hathaway",
+   "summary": "El inversor multimillonario y filántropo Warren Buffett murió a los 96 años, según confirmó la directiva de Berkshire Hathaway. El hecho marca el inicio formal de una transición ejecutiva histórica en uno de los conglomerados con mayor peso patrimonial y financiero del mercado global.",
+   "region": "Estados Unidos / Global",
+   "importance": 4,
+   "source": "CBC News"
+  },
+  {
+   "title": "El Nasdaq repunta un 1,3% apoyado por el sector de semiconductores y criptomonedas",
+   "summary": "Las acciones tecnológicas lideraron las ganancias en Wall Street, impulsadas por la estabilización de Nvidia y el avance del Bitcoin por encima de 60.000 dólares. El movimiento amortiguó la alta volatilidad observada en noviembre, a pesar del entorno de mayores tipos de interés.",
+   "region": "Global / Wall Street",
+   "importance": 3,
+   "source": "Eurasia Business News"
+  }
+ ],
+ "ai": [],
+ "markets": {
+  "brent": 94.79,
+  "wti": 86.38,
+  "ttf": 83.66,
+  "us10y": 5.05
+ },
+ "tension": 70,
+ "sources": [
+  {
+   "title": "thestandard.com.hk",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_SyWbHHMMpTcGOYCninxLLwC9rrPtQH3WF97vMlK0S-3adnrLDB2EDw3Ed6UUnnZu0bjSch7aZLtkPMR3rZzD9qCy7ZgvhjzlMplxmLEaWA1GiC5WJ-pFS2jRQyFe6Mau11rX63xtyDjqgLmED1fM0fpYez8c1mGUdOtDVcg2kPTorwtikQ=="
+  },
+  {
+   "title": "ndtvprofit.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9scRL0b0j7B1uiPHW5bUoP8kLQvplFN6W09EhYKp7iBNU0BwZJ9ZeNjTsl_VnZzZG_EDhmqTi7FHZNqOpKwpbD11HKpGxhKid7NKk1dpZ9wjP-jIGsQKFaGzlXgFHi9MD7BEAWbYyx6mmUHJuLwfvdcbPDFbH972EgcQHMTfjjjTtaDik_lBPe0hy_kj4NexPw2XxKq3Gjtfd1CYE0WrxAhJeVeckqcKXwPE9JzudpWkVGzKwfGaX-RUd7QNFDivUiusoBEp6j2bwi2p4QoAdZ_WsIyB6zurqbckKF3mHgomMKtBJKNADj_fMHX02NkQlWZDly3dI"
+  },
+  {
+   "title": "tradingkey.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG76ntaR_NlOiIGxYvrcpHN3P3wa1mdMnRw3nv3CHNphQZhxp9zG_cl99JLdpE14GqYjnWtwlp-7eZ6s8_w5c-DKEiV8WwYKN9nX7kL6srJ9wCENV-F8-yLPsexgPNPnH9gHCQ1kOlqee02CPHsCnHvJIzofkRQttfNk6zmqK7SNQtQphhNe8E1hpRxPNC5p_htvJfmQSWt-PJwIfuiaK1oaaEdgtQpO7jcpiY9HniPJBxkGOlAoyyeJbgou3ytXVbU"
+  },
+  {
+   "title": "xtb.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjC6dFCbB54moWI3V7YqiD1E-eeoQhj24N1CTWpqEsf2oIciEpeyOEd1HqITaENgQ5RJJMamq0a9RfSROYW804g4hGJTynwK6uTTGMR9gg2-YvgcFhJMqS4hPalg3qUpUUyrEu98QyrCfhCsQ6mpBpSAPE5KeMKACt6UjpwAZ6r6Y_bFr4kpN-sw=="
+  },
+  {
+   "title": "aa.com.tr",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb9xaCiHTHLjNMQZep2QnOs0gaF1_abuPnZ0pcwc6YiRIs9IFbfqPAR1jiJ2YzXF0_j4U_JPiSyLoACblqtoZbzlqgA7y8zc-umMlCFhI_tj35xkUvGTaGxNmFf4jn7vppSzc1PSVp1B7lP5UpQxHIBTUMMy38p7Q5FPJtbJh0xUz3ux2pgb31eZQPGwSa3arzLp98wrX_knHf3J0zGVtxKJbMFHkdc1EJAOr7Jb7KETLpQG8I"
+  },
+  {
+   "title": "ecb-watch.eu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3gqRDRnYmsa-J6CGMKEXqtLP6pwDbyFjXzP8Ua1BMFltdBa1UsdHxDLeODaxHLo0uzs4tW8mZ_Ox-sfXioTCVqymEEFE0F1F-7Fk="
+  },
+  {
+   "title": "admiralmarkets.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRkVuzJEy8IqmMslFQyIXU1BNzsl9_ifCjlRsr4CiOydtP9mD4s3bF9lGNb8fIDMk2dB7yJU_2EyuIzI6ZfqhZTYuBD8FdSkuyJMb6f5Aw84Pd525KPJpqIfV0_cfS5OElsr5g0B-yBjBAJnlu3vsf8MDVRSSmGTqd56MH2RZOK6L1CG7UYTKeotcBWrG38FoRLLmSq9c_gw=="
+  },
+  {
+   "title": "briskmarkets.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmKp0zoEzUEswodQXcgg09HMBUXknylztr3kvTyhvqJyvaYxLPiWMNHEeFvhvIl-oStH-pXLELGWSCYRQdNP4IYt2EkcOvK2oxPVkJk_4b2e6vENShIZ3g2o-btNo8YirA5eLTYCbTaM-Mt2Gri0VeTqIvnBhwEWyKHmbG1qRf0znCa9rmshNp_GE1D0Aq3_0="
+  },
+  {
+   "title": "mpamag.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnkP-VaPq8ld2DP4gikqx4_k2T6BQW-PM0cS96HWjlweqnr_Z8-vRGYgzK0xPVBq1G8tZKDRtWdVsTRU3JqmKoJgyLvTIi616r3CL1utTQpXJK3y03iO0Md-KhO3WP8HJy74frWznglZP6FG_tjViJLgD2qiaLU8-2lXUIlUMMyX9VHeaLs8AnB_qV8yJE5Nv-g6XYDTQs9x4PuG41wYbeGKo="
+  },
+  {
+   "title": "hklaw.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPVRA_0inP8n1Z1ttIbyKmqzKhpirlECOoV6shqM2tvEmzfRiOVS-3U_BjbruQUxLEPB-M-jUyZv45Kf6Uz1PWB2owPZNI4sFuD_SeSU3cNjiTCo3JCzG1xUh9ZLSblNiNaWJQyNwPu9-yLJuvvTJuhTTS6f6J3yNctb29J6BKTgBqJJxlsfEtMJHu1Tvd"
+  },
+  {
+   "title": "majorityleader.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7MTbZ8AvnpJBnfgDLg0THsk4lSh2XZ50zWspHcoJz2tANRj_23jbOgsbuK1khLIJHQndKgBGh2sU3WypKD_G-kB9CQIQgZ2esyd9uyhxZ5T2wjVUJjKxA6gEjsJMP6ydnuf502dkYRo-SWuTU9IIiwNM8wCSIUGZgmCxwNw=="
+  },
+  {
+   "title": "wisevoter.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8FUcrjAArwoMJJ8t6D_SAt4JT4sHQMpGO_zr7NonVcfvSewRWSIIq52rLwmvibUJdRxogfU--FHGLOtgu_Hr4K3voNOFb2ED2Hb23QwrgOqQfLsKmeZ82oA2VVe-VphRID1ct68f_yKnUv1I0UNDA8d6ZdoKHw6Azfwxz7iY"
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFboWrnjs1-NM7asKtwOa44QxWBBCmdEEtaYVpnvgpoBu9NGFPj2m9fBDaE8Vfsa8z5Hvj0tvGMGFva4JPLMPs6FSeaxW9ma6vn6AAlZhoedKiC6yqJ9nD0cA0Jr7yO0ekhrXPOgFskpZ2n"
+  },
+  {
+   "title": "eurasiabusinessnews.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCFZSYkgH3Rg_wbxfnOvXqmAbPvbARyWxB7wcHB1JtZoK3DM4PQ4Aq2Fu12pHxYVGYRVr3ay45jNDtg4Pyccri3MvLQ5bMJZwLjRbny_TWDG5QtA3jGlQ_Kx7FP9TZb3vIR7sOiLSgS_q4KuzdW-Zud3i1gThtrYYKj0afMQEPZJlmf5xyJP_jBSQdoDl_XKaiq7j3TEC9T8lDRP_yX16WYMjfqvH9IXTVVbytRbcJSAx2Oavs3UUa"
+  },
+  {
+   "title": "cbc.ca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2_R3zVHUBENairGrRoyCahOiG2z6OSfW0PR_tchExCXAOcvl0YhG4d2LkjFBr_etCTPT1Kf104y33l7yr_FeBWjLhsdHRpeZGCnEO1YSKAZ61eQ=="
+  },
+  {
+   "title": "unite.ai",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC62UP58zzGwxxHZ-JNeQ60eWCI5EaFx4VsNedABYgKME_hF4DS3q2F3pcagkygHfMP3-j7wuNyHAXxj6Mz8xl3EeaFHA197C3aeModPEfznnIJnA_bJdMA1fVIC8Ir3LFNjlMsB1l7sB-Cz9qqrfwF1HBTihI6DhxqLFfmXngXr2OoDcHolzKPlE="
+  },
+  {
+   "title": "politifact.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ_Gn_JL-T2QHoXWDf6mpSXOe3M-lgmjaOs9PsGnqzJKpTihRjKksw2neT_qVvrjXBXIDTBcyEQWB7lRv6aY0bjk_SBHRiKauyGX6qFWZ88XfSe9hEtEW_PMKH6NvtxcGGlkYShcP7A6wA2BQKOW17grJDKf5m6S78VWRrPO4QCXY="
+  },
+  {
+   "title": "casrai.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzp1F-wl_r3UEFRMwSWr5qQbRphYTpJI175U282SgGiFnc7XBeRGVJ8ycl4d4yYsfldSVEX4y6-pNb9Y5dTZg73APr7PB_PvzC9oel3guZ5ZRengJVfDeg7rylG4JtJHVSUzK55mJNBj_gpkBiGNKDMra_TcNYzCMbV73Sqpk3DDTZkP7X-fCZK-cPKCbONA=="
+  },
+  {
+   "title": "kernradio.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnDHB07wz7LC-eqjbIkVwIKmEJaZeFHwLKi6AwTIH0FOrzNeBZ_bzU2ya7-lw_En1-ztEntHgTQEAU8KXEhFOrBBmb9uqnGjunQ4K0_o_FsfhAXvPsjiKf29aHnw7OzESUSD8oCiJt8EQ5keMD4pEJ_iMS4gIG4xOdrwaybEsF6aPYNahkJJv2_yWOrAY-hI_L0gsjCHHQT7tMoEN7LsPYg_T32AsI1CwYac5kwJmPVsqxDeXZtsXZTLM="
+  },
+  {
+   "title": "latimes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeMXSifU_CPZn3N2styZDkGJKQBIwM7cGHxJHdrk3dXX08jjOYI-FfLNdtQa4z6TbeXdX__jFOef7YulqGAWSEbBXuydjaSK88L92w1XPtNGDgZq_rPXeZ4OH6tOA-u860rWIH3ZZxlWHDuYw1Q2yQQpLVZ4wCJOg3FnZvaQUkJgIjTLd-2dVP-TlELGInRsYl1a8X2mLp7NyCMAmTFSUUaXBhhEy_95VDUQUS4qhM-mw7"
+  },
+  {
+   "title": "mashable.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvr_LWo6uRGlepipafS09u68zF7Y-edGDrMKn39dxIx8lVLtLj2RyXclSP4ChKzg0iv752Un0dhyYpu2g6DbTgjYFVyetcYgPph-h7u5BesvYkp44JBjmNJ6dzEle4_Vn3TyCTQjP0G4fRzKezlFrXTjO3__LdYj5z01diaRXylrtUDzMotHBYoIc="
+  },
+  {
+   "title": "netz-trends.de",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoNq_1MKbZYdMSoo3_HEWgw4NtZgfG0_CKC_hCA7ZKwBDNL8ov523bOPZL4lWTBxpr79wLpDCEjM02OsSfwYqVhieavPezuBppGAVA3Nl8xjyfbbb7j93S85PAQD-nLpSWbWkDPTpR5VUKHysgqjhR8DyNlWqOQdfwaqehaVsDJ7OmyXZlASyU3TsBfitt"
+  },
+  {
+   "title": "tokenpost.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjhzZusjDhzy0DtO0w7SzhRjt_h7wc-HCcd-NjvT92xBIOKVI6PKpWhcE2KMaZ-CCgG89-LIr1Vun_UFa_qWzhFw0ii-ukTlt_fohoN-zWAC8zM7R_pJg6PtpfuXTPrK8NrFw="
+  },
+  {
+   "title": "morningstar.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF95SpUX-08a0cbjGzwIJLuL-Uumx_tIReDIzjUhGuiQkTpP-93utZkKuLN7z-K-U38WxmVqNUMPwBodQdVABp0wvCdrNNOFVWmFjNHGv2n4CqzNbYDulbT7s7_FNM2hF8Mkq-PlS3aWEYLpMuLZYBGRv3P2J20Ai1plASsFAwJw6xlMQ8Ppa_jc2RDO5WXOZFZ9_QfQ_pGQ5ssEZROgSVIQdH5zcfbKj23PTRHgi8P9lDbLcpWA7ng1x4NvGYQ2zOpUpNDm-AF_R2NNeWLTakBLLFLJkTvtEYYLw=="
+  },
+  {
+   "title": "commoditypriceapi.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkQE_xnAdH91CFhEx_70WTgBDSO1pMEGC39Hm185YvxJRTub6eab7RNxm1iiTN2kaoD_agp_YeQIsByfCjv80tEIPgyzlVlbvUQ3CwxTM9Aj9oWfr4LyZEIbD0oQT1CtaGL4yCzPxoa-1f4ssuodKnZKOy"
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiaE80BamNpHdGrfdB3SdEuzCHmrWvhnQ7NuJl5ub4Vodhwi894jcXKfRUa_z6Zm6Nv4x9TdLUGo9qmdrv8zGF8bQ15fiA4ala469PmFmKlnp58SSIIXumsKbiiVCOrLmHNvrHTLgwEm2k510OsDC2rpY-Xu4="
+  }
+ ]
+}
