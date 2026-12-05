@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T14:39:38.303Z",
+ "items": [
+  {
+   "title": "Un caza F-16 estadounidense se estrella cerca del Estrecho de Ormuz en medio de fricciones navales con Irán",
+   "summary": "Un avión de combate F-16 de la Fuerza Aérea de EE. UU. cayó en las inmediaciones del Estrecho de Ormuz frente al litoral de Omán, requiriendo el rescate inmediato del piloto por fuerzas navales aliadas. Teherán reclamó inicialmente el derribo para luego desmentirlo, mientras mantiene amenazas sobre las rutas de navegación comercial en el Golfo.",
+   "region": "Oriente Medio (Golfo Pérsico)",
+   "importance": 5,
+   "source": "Iran International / Jordan News"
+  },
+  {
+   "title": "Ataque con drones y misiles de los rebeldes hutíes impacta bases militares en territorio saudí",
+   "summary": "Fuerzas hutíes atacaron instalaciones militares en el sur de Arabia Saudita, provocando la muerte de oficiales, entre ellos un comandante naval sirio de visita. La portavocía militar insurgente reivindicó la ofensiva sobre dos campamentos de las fuerzas armadas saudíes.",
+   "region": "Oriente Medio (Yemen / Arabia Saudita)",
+   "importance": 4,
+   "source": "Associated Press (recogido en Just Security)"
+  },
+  {
+   "title": "El crudo Brent y el WTI retroceden más de un 1,4% por el desplome de las nóminas en EE. UU.",
+   "summary": "El Departamento de Trabajo de EE. UU. reportó una caída neta de 6.000 empleos no agrícolas en noviembre frente a las expectativas de creación de 90.000 puestos. La cifra laboral, sumada a un alza semanal de 3,3 millones de barriles en inventarios comerciales de crudo estadounidense, presionó a la baja los futuros petroleros.",
+   "region": "Global / América del Norte",
+   "importance": 4,
+   "source": "Nation Thailand"
+  },
+  {
+   "title": "El rendimiento del bono estadounidense a 10 años cede levemente pero consolida el nivel sobre el 5%",
+   "summary": "La rentabilidad del bono soberano estadounidense a 10 años finalizó la sesión en 5,01%-5,02%, moderándose tras el débil informe laboral pero manteniéndose en umbrales restrictivos. El mercado de deuda descuenta con más de un 90% de probabilidad una subida de tipos de interés de 25 puntos básicos en la reunión del FOMC del 9 de diciembre.",
+   "region": "América del Norte / Global",
+   "importance": 4,
+   "source": "Seeking Alpha"
+  },
+  {
+   "title": "Rusia incorpora el submarino nuclear 'Perm' equipado de serie con misiles hipersónicos Zircon",
+   "summary": "El presidente ruso Vladímir Putin formalizó la entrada en servicio del submarino de ataque de propulsión nuclear Perm (clase Yasen-M), la primera unidad construida específicamente para portar misiles 3M22 Zircon de serie. La nave completó sus pruebas en el mar en los astilleros Sevmash antes de su prevista transferencia estratégica a la Flota del Pacífico.",
+   "region": "Rusia / Asia-Pacífico",
+   "importance": 4,
+   "source": "Asia Times"
+  },
+  {
+   "title": "Seis bancos públicos de la Unión Europea y el BEI lanzan un fondo de 500 millones de euros para defensa",
+   "summary": "El Banco Europeo de Inversiones (BEI) y cinco entidades financieras públicas de Estados miembros constituyeron un vehículo financiero conjunto orientado a proyectos de seguridad comunitaria. La medida busca agilizar la inversión en tecnologías de defensa duales ante las persistentes tensiones geopolíticas en el este europeo.",
+   "region": "Europa",
+   "importance": 3,
+   "source": "Modern Diplomacy"
+  },
+  {
+   "title": "Protestas en Líbano tras la apertura de juicio gubernamental contra redes de armamento de Hezbolá",
+   "summary": "Simpatizantes de Hezbolá protagonizaron manifestaciones en Beirut y otras ciudades libanesas en rechazo a la remisión al Consejo Judicial de un expediente por tráfico de armas y explosivos. El proceso judicial constituye una confrontación directa entre las instituciones judiciales del país y las facciones armadas proiraníes.",
+   "region": "Oriente Medio",
+   "importance": 3,
+   "source": "Reuters / Iran International"
+  },
+  {
+   "title": "Apertura del Foro Económico de Palandöken centrada en el impacto de la incertidumbre geopolítica en los flujos de capital",
+   "summary": "El foro inaugurado en Erzurum reunió a delegaciones de 60 países para evaluar la reconfiguración del comercio e inversiones transfronterizas. Las ponencias destacaron cómo las sanciones y los conflictos regionales están obligando a los países intermedios a diversificar sus cadenas de suministro manufacturero y energético.",
+   "region": "Oriente Medio / Eurasia",
+   "importance": 2,
+   "source": "The Astana Times"
+  }
+ ],
+ "ai": [],
+ "markets": {
+  "brent": 91.63,
+  "wti": 83.15,
+  "ttf": 80.51,
+  "us10y": 5.01
+ },
+ "tension": 72,
+ "sources": [
+  {
+   "title": "iranintl.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqX1kBthDKULulzcb3kR0fbn74ituwvBZQXen3QwxUY9qo7Z4AZ7DlQ2kk5Zxv7v7zDUw6ZQeMHQFCqZzUOlaoM7U9ltTuObbYN_kpwb3eNEdnbRWR0pn-VqUYF-O9"
+  },
+  {
+   "title": "jordannews.jo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzJbdCNbawqafjJpT99GaAAAyaT-00R4YoiiN8cNn4Mnxd9NUFQPqpjUffvIJhSe_XalM5Yh_vroySe0ikXAgvEERYV2VC053DBOoj1hiB6uyJTmb3n8b0Ofg7zpOMCfSmPveiF4wjMQJ4nqTlIZtUYks3l5SQ6y_TnaywyN2yDlISZgksuD-ScuIBYzKjwcaR7TC71DgrWoV5xKzAcc_5-Q=="
+  },
+  {
+   "title": "nationthailand.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq--FVlRNTdtseEah3PZ4nXid4a5-MzTzqchCiwMLV2WbX6PPdZGd9IT8eLkYN7jYEA0u3cH3xeqMJbgGCOn-4JLWTggpdWyonuKQeCmmdofW_MRyChzrR5e-WLg2vEcfVsoJ7SyVn7Q=="
+  },
+  {
+   "title": "justsecurity.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhirOJQ_Cy7FZ0MbQCVoY1ImO24PVxsH74S3bBVB3bUYapv1RM-XzTya7-lHR5d4CSMk89aAGc4g9QmEk5yzdT-T01nKW5sfe14oALZI6vfjclGRxqKzqKEJvsBgCZgKNM0YN4mZD4HWDzIuzsdYz_IDlvLFWFIkE="
+  },
+  {
+   "title": "seekingalpha.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCayVaQSJQMIyKUrdaZXQKmXC5KPtg0sGzEdDtMfBTbq5LPqwe5bKF4iqejX56M6W8Bf2EtgMf7UD_LO1jkjbIC3K_7QxOKMdxMe27fwbfZ47rsU3iWa3DJ-7pNCWw_PeQaXsVFLimomKL6TPGTThxU3eC4Iyj5N_VKL6oeb53ZBF__zGkol4="
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlu02hGZ3ro3rHM4bTFAV8uNxTd6fwNe7AlpCZgWgMXf_ZC6ci4uIz9N300hsIEQF9cN_CqlQmX8www9zSqGWBI2zN5SpOj6DjsNVHYUYtN7FMKJOMlxS9OvrV7UMUOmrLl0J6EJevxJqUActLYZvAW4DmRSnh"
+  },
+  {
+   "title": "forbes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBRa4xy2onSTsPjUQHyRQ06Xn8C0dHYfTzNU9lGc2CMeXyXDrMEQSPBSfibziAO3o0odqprrEohAiAMa_m0UwrnkCrXrLf_L8MhrfSRNx4LqOL_RQbABeGAYEw6kRGhxujdxg9Bg75EBtAVNH67w=="
+  },
+  {
+   "title": "briefs.co",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBaWYvidtmC465pH39P4dKzGxvbIYIyKIWFZSfvnQ8FxJ2xvrmCvLw_tGgyTRwfwAkDFwj7t82C7TIYHC1VLOgzNV4XPpTTN7yPy7dKQmjcplEnwbFlpOY5PLuEPAuQ5Z0FxiZQIIAsgJSVs7HFMircC8UAENBQGAFmb3RFdGLzSLWwJWKpyAz9KaexqXi"
+  },
+  {
+   "title": "asiatimes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHzJlCwJcxLpadElSSaDU4hsOHObb5m-zFIjZKpkbPw1EXEdlfueZAsfz5mu2PT2L0440znL1hZq8ifJenBrTxgtbskp44PMt21eRnlqS3JFQ9d5B5H_Q2KnvOmjQIIkX3Fffo0q2lXLY9fzI3yuwiKk8i1-cnlRbVHy2yb7n4HKm_RgmIukHy8Oj7SuJx1BExUb8="
+  },
+  {
+   "title": "moderndiplomacy.eu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkRWCSl8ObCXWY00Ne1ImldWc6czTJrbe8a04LzPcBvm6yYHOP0YyLTK6CaEVu0-0GEA_6_BylBVKoPgibKcb7R1xzH0DKPZ20zZEnFo7yo8lK4m-ONHK3zTc9oCGCxNSWfMht_5mRck7rpQfIhB156xxdHyx5KTD8LCXR6hvgbduBhjUDhqURmbAfJ_izF5sKiSw36P6_87UVm6VhuSdbPUJG7Drs"
+  },
+  {
+   "title": "astanatimes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHo59shfkvsHNIGiNG_g6-NvB3rvBF1QNaueCTn-pOCs-Oc2qu8MREewWZpUhlgNnk_E7kgEBqZNDU20m2pek8i6LRS2CYloyfYHHuEPB4313rSE-DZ6vHkC0zj3slh2V2UgCQFhY3xSnozQD4994Whoa2lnD53vMmI0rvTYDHqapoYIjVl3krtGcQpVkL9t_IQ_cL_FW3hR-LNLO8TBF2lP2fEhG09S28yzgIEA=="
+  },
+  {
+   "title": "wsls.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn4iwQcZf0fwmOuMLjjJosLQcUn5l05rg9-cw2ofmXV4XeKDXaeN-BG-H4flp8c5Wh0ZFMZuUXIvfd1f5Pau4VJLq9DyCqo3iP0m52Ip6oNAk-rLy4sXC9IPxo7TZ8CyAa8zbHvm0n3oqUNIBk2C81mvxKZ4-psxczc3-7Odd-Cbsv6T9h_AW4gQqlQxm2cmYAdnIlHN9I0kmS-1Ccxcq3OGChRboggDPlp05FWjYdJ5Oc6we11AdsNNhAoX24pll1z-hr0w=="
+  },
+  {
+   "title": "aiedgeinsights.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9nSDETFjdM0V5-DpVQ6pGvMp3m5NXdzIc028CYsrJIqWqF_PYHMTsZ8E7Xk8z9TMaQm0JZiMkjZwhSBSo-PpWxwPAqXAPtNgOLVFYTieKdC31uP9be6AhKyRlgJpFSGJy2pwab27UEn2emjUkN84JbFp5LcXv1G5JDmfvdCsEJw=="
+  },
+  {
+   "title": "medium.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5RLsBFtBX_f98lVFS0WRzGc2p4ta1SYmZpLMYXyUm3ICkedYIkNCDDwFpK-f8S-8nyUB_u2VebnuAdz1I_Ks8tLIBdK_3WzFlVcMIe3S58DiDorPaRebG4it02pWkrGRbgxHRMPJC3oC9ARzlrVrg-yi8vS4YJBjjL1IViGWI6vfD_HXlLdu0GKALNgS58snz4e9TF4AXN2A="
+  },
+  {
+   "title": "briefs.co",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGirV2XYD4LMhDDii8TXeYHZlLMqrxTz5gAoISlXBbCGKjZton1sb-gGduGX-63IwjbVQLY7rtgS0yeQnkMyAGfNCIi-C-aCORLAFs5GhC2seTV33jqRhjYXUQ1E8MglQKNHRjoNUPuoEI9wY-yFRGjKraxhUH_TOSMLxvmgc-OBc9anI1XXKquSHI="
+  },
+  {
+   "title": "obawebsite.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnVAYYLQwgHgQL3bSHwypTkHjuG8-4omTT0BdSfTWP6vJ3ME4jynryh7RhCBqzlFLa1harI__QGsrRzJ4D9iGLUV6kF-UHRARO7dwL3gP1eGts8K4-MH8wW7-JKk-q6QJaiEZ_vsgVUnbc_rLfNOrCRkPDxD1WFePpYrMaP2kI5cYscOc="
+  },
+  {
+   "title": "cnn.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcjS3eS99hWpOX8vm-LtLqbcoKC1s01lritUFXXJ2zoJq5VfyRbhrRbXC5dzPFZjBTAwK_I46EbTn8abyee8aqBqpbykcfoP90E9PjoxXHYKAA-4pzlTOxqIhxc7Ke-z-_STVxgxdbVO7DoQtPsnsALa4aaG3cLlukBQhzRoq2jboAn9b0bg=="
+  },
+  {
+   "title": "ceoeconomy.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDk2x5HWCwvP-m8YaOFkZxM7IQScidUjZGW8I55OHeing2dO0NysFyJbTawG2SMhGUPg3rXGMAhQHBlEXozo-HOyLWWKvHah56BpIDMoD-jB8wMzc3UQDY3JIUEpMiKTragu-G3gi9jU3vyKU="
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhiBz_CJPQQmIIT81qZT4T-z-zFaOSdzH9porBo0aSMcmCEQLWI1u9Z6hWRWI8QmM7-HJPvb-sPjzROCWfb1yyxvXjkmVZYF_6HqrehbltiiDQxCeXvpozCBHnCm222yb83SvA6y4RCaRPGw=="
+  },
+  {
+   "title": "ice.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1FG07Vcz_LlYuA1FVfA6-1CjZP9A8wfnYYD44jsWL7XEu3M00IqzEJcCU7NhORaGo_vU6kCdVEDPuiJ_PahVhBm93Mtr49XobdG8A89lySQZ-bDd5tQhgN6Lwi9Slgo-OD2bssdzmEPLTXIQb6-o856D_fjrdkLWIIfcXh59xpqdkUa0jWkvefDeTik0ALA=="
+  },
+  {
+   "title": "fxstreet.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDdN1WhMgplv6n2XOVcrt_ANQInu7MMHkcxHkGZ3fKg51xkOrkMssdCbOt1GsSFGNR_xAbTbt4U7SH1ws-IygYLVRWG1XgfMgMo_bdCQyd4gtdwHX7AicqTK_ISXpaQZ4O5ETKYv6tOweJiRWcJvggfXUO7zyFUDH4Yo0XhaODJm74kbHlyjK6ypWOhOvHVIAcQUmLeezpFkzOfuPSR234qA0RBQ8ONec2"
+  }
+ ]
+}
