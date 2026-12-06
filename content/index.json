@@ -1,6 +1,14 @@
 {
  "diarios": [
   {
+   "date": "2026-12-06",
+   "label": "6 de diciembre de 2026",
+   "week": "2026-W49",
+   "items": 7,
+   "tension": 68,
+   "file": "content/diarios/2026-12-06.md"
+  },
+  {
    "date": "2026-12-05",
    "label": "5 de diciembre de 2026",
    "week": "2026-W49",

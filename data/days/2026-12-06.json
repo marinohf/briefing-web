@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T14:39:04.844Z",
+ "items": [
+  {
+   "title": "La CIA anticipa que Moscú no evaluará una vía diplomática en Ucrania antes de la primavera",
+   "summary": "El director de la CIA, John Ratcliffe, declaró que los análisis de inteligencia indican que Vladimir Putin no contempla una negociación de paz para Ucrania en el corto plazo. Según el organismo, las operaciones de desgaste de las fuerzas rusas continuarán al menos hasta el deshielo primaveral.",
+   "region": "Europa del Este / Norteamérica",
+   "importance": 4,
+   "source": "Modern Diplomacy"
+  },
+  {
+   "title": "Irán abre la puerta al diálogo regional en Doha mientras persisten incidentes marítimos en Ormuz",
+   "summary": "Durante su intervención en el Foro de Doha, el ministro de Exteriores iraní, Abbas Araghchi, afirmó el inicio de contactos con países del Golfo para configurar una nueva arquitectura de seguridad regional. No obstante, la Marina del CGRI reportó incendios y explosiones en petroleros al este del estrecho de Ormuz, acusándolos de transbordos ilícitos de crudo.",
+   "region": "Oriente Medio",
+   "importance": 5,
+   "source": "Anadolu Ajansı / JCFA"
+  },
+  {
+   "title": "Cuenta regresiva política en Israel ante el vencimiento del mandato de Gadi Eisenkot",
+   "summary": "El partido Yashar de Gadi Eisenkot sumó a seis diputados disidentes de Naftali Bennett, alcanzando 27 escaños e igualando al Likud de Benjamin Netanyahu en la Knesset. Eisenkot apura las últimas horas de su plazo legal para presentar un gobierno de coalición o solicitar formalmente una prórroga de dos semanas al presidente Herzog.",
+   "region": "Oriente Medio",
+   "importance": 4,
+   "source": "Modern Diplomacy"
+  },
+  {
+   "title": "Pionyang y Pekín refuerzan su alineamiento estratégico tras la cumbre Xi-Kim",
+   "summary": "Medios estatales norcoreanos calificaron como un hito la conclusión de la visita de Estado de Kim Jong Un a China, tras reunirse por segunda vez en el año con Xi Jinping. El encuentro sella un mayor equilibrio diplomático para el régimen de Pionyang tras meses de acercamiento militar prioritario hacia Rusia.",
+   "region": "Asia-Pacífico",
+   "importance": 3,
+   "source": "Modern Diplomacy (con información de Reuters)"
+  },
+  {
+   "title": "El mercado laboral de EE. UU. sorprende a la baja y altera el escenario para la Reserva Federal",
+   "summary": "La Oficina de Estadísticas Laborales de EE. UU. informó una inesperada pérdida de 6.000 puestos no agrícolas en noviembre, frente al aumento previsto de unas 90.000 contrataciones. El deterioro en la creación de empleo intensificó el debate sobre si la Fed se verá forzada a moderar sus tipos ante señales tangibles de enfriamiento económico.",
+   "region": "Norteamérica",
+   "importance": 5,
+   "source": "Reuters / Nation Thailand"
+  },
+  {
+   "title": "El crudo se mantiene presionado a la baja por acumulación de inventarios y recortes de precios saudíes",
+   "summary": "Las cotizaciones petroleras cerraron a la defensiva ante el incremento de 3,3 millones de barriles en las reservas comerciales estadounidenses y el elevado ritmo de refinación. Asimismo, Arabia Saudí implementó rebajas en sus precios oficiales de venta hacia el mercado asiático para preservar cuota ante la debilidad del consumo.",
+   "region": "Global",
+   "importance": 4,
+   "source": "Rediff Money"
+  },
+  {
+   "title": "Las Fuerzas Armadas de EE. UU. ejecutan a Nidal Hasan mediante pelotón de fusilamiento",
+   "summary": "El Ejército de EE. UU. ejecutó en Fort Hood al autor de la matanza de 2009, Nidal Hasan, tras el rechazo definitivo de sus recursos ante la Corte Suprema. El hecho marca la primera ejecución militar bajo jurisdicción federal estadounidense en 65 años.",
+   "region": "Norteamérica",
+   "importance": 2,
+   "source": "Reuters"
+  }
+ ],
+ "ai": [
+  {
+   "tag": "",
+   "title": "Aceleración preventiva hacia criptografía poscuántica tras alertas de la NSA",
+   "summary": "Firmas como Anthropic y OpenAI adelantaron su migración defensiva a estándares poscuánticos para la primera mitad de 2027 tras advertencias oficiales de los servicios de inteligencia de EE. UU. sobre debilidades en los algoritmos tradicionales expuestas por modelos de IA avanzados.",
+   "why": "Tras advertencias oficiales de los servicios de inteligencia de EE. UU. sobre debilidades en los algoritmos tradicionales expuestas por modelos de IA avanzados, firmas como Anthropic y OpenAI adelantaron su migración defensiva a estándares poscuánticos para la primera mitad de 2027. Una brecha algorítmica en estos sistemas pondría en riesgo la arquitectura de pagos global, los secretos de Estado y las redes financieras."
+  },
+  {
+   "tag": "",
+   "title": "Desplome de criptoactivos impulsado por temores a vulnerabilidades de cifrado derivadas de la IA",
+   "summary": "El precio de Bitcoin y otros activos digitales acumuló caídas cercanas al 40% a raíz de la inquietud institucional sobre si las capacidades de razonamiento y análisis de modelos frontera pueden vulnerar claves criptográficas comerciales.",
+   "why": "El precio de Bitcoin y otros activos digitales acumuló caídas cercanas al 40% a raíz de la inquietud institucional sobre si las capacidades de razonamiento y análisis de modelos frontera pueden vulnerar claves criptográficas comerciales. Refleja cómo los avances en capacidades de frontera generan volatilidad financiera directa y shock de confianza en infraestructuras descentralizadas."
+  },
+  {
+   "tag": "",
+   "title": "Cuestionamiento legislativo en EE. UU. sobre exportación de semiconductores de Nvidia a China",
+   "summary": "Interrogatorio a puerta cerrada y comparecencias en el Congreso estadounidense respecto a las ventas de microchips adaptados y presuntas filtraciones de propiedad intelectual.",
+   "why": "El interrogatorio a puerta cerrada y las comparecencias en el Congreso estadounidense respecto a las ventas de microchips adaptados y presuntas filtraciones de propiedad intelectual elevan la presión para cerrar cualquier vía de transferencia de silicio avanzado hacia Pekín. Esto condiciona los ingresos de los gigantes del hardware e intensifica la carrera por soberanía en diseño de chips."
+  },
+  {
+   "tag": "",
+   "title": "El Reino Unido y la Unión Europea ajustan exigencias de supervisión humana y gobernanza sobre agentes autónomos",
+   "summary": "La entrada en vigor escalonada de obligaciones regulatorias (como el AI Act europeo y los marcos británicos) exige a las compañías mecanismos vinculantes de control humano antes de desplegar modelos agentivos en procesos críticos.",
+   "why": "La entrada en vigor escalonada de obligaciones regulatorias (como el AI Act europeo y los marcos británicos) exige a las compañías mecanismos vinculantes de control humano antes de desplegar modelos agentivos en procesos críticos. Esto impone costes adicionales de auditoría y condiciona los cronogramas de despliegue corporativo."
+  }
+ ],
+ "markets": {
+  "brent": 91.63,
+  "wti": 83.15,
+  "ttf": 80.21,
+  "us10y": 5.01
+ },
+ "tension": 68,
+ "sources": [
+  {
+   "title": "moderndiplomacy.eu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFqjvtXJbmDA4hXmAyfIKPYjeV7I2edvI3swp88DqvPo3iIctna_8yk6bVdYOluNkIqUDoOAJRoAUEn4M97pNt4SEkiDs5zu3t-h7cDKv7jgv5Zk3nXNNxCAnXPi0Km2j9RN2ZOlnhhIRvKR1iCufJqlkqdS_ZqLL78kCL3sqjjxRr4mSUWOS3bK4qxRLoe9gyTBBS9c4klvDTAd8zy71OtXPc"
+  },
+  {
+   "title": "aa.com.tr",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYe2gG0eZq3m9PJp-b72GDiAarSmq7ekxphx3wpiqXF4pVeLRVjwOW58pm7VlxP9sjlsOaHdd0Q6VSAut4NtNUaQ7pNV-7OjdPcmKPOuImqqsxwmvV3UNVesOzrr2vw4vbJjT37OvXbgzWQzBfSBB1-H4meZimZ-8="
+  },
+  {
+   "title": "jcfa.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFutZoPqMphbKY1AwlTfMgq8hFgBTJ2FmmD9Yed3sUafqgPLR7cH7naHqcRS5d9zMt_eZo2H3iQv-Xm8PKNu4aJeXG2hOZUS_scOsbWMEckY5g2r-2thZbK9IOlsIDVUxaJ5vjYdsaapXSyuLAWi4JqKZ7VI1xlgvHW2eg0Y2HIC6cM3saJYx98amq8vtP_uXZFupDRRkZhg5iJxg_-vsJ68OOVdpxqWOw01X2iQAox"
+  },
+  {
+   "title": "moderndiplomacy.eu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoUQVRSvek245ksjnMb-HvQmvNIqZzZ8rxxkxp36BuhPh3iW2na6QCTuoQ8h9KfrGeo9bJsRwgRZHhb3P3TIhFlAfZ9In5eZZZwkcdnJHS2FrdbUUBl1DEtMLlYFdnvQ1bTbvi4gaPVNFh_e8ssu6B5wDsICk3mKC13AAHPWQKy2gQyxUxZIEjs0Te_WPwiw27R-r26AtwVdXG82bO"
+  },
+  {
+   "title": "moderndiplomacy.eu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw3k_PZZ6LXdKYwBo2J95P8oz5Qm7Cf0x_YIQcWEBepFGpJ9wm5k4i0XGAhLtZ0B_gxaKtazDKS2LFg9yncDcCjM02DAttQCF1hnPSinzd7Tuf5NHoAb4W3SCoDg_h0fp1K9-TEwL-_hYqU3kWi33lyxrLH7KzAJTSjNxs_BjmHUPRf1zIPpVKV7v6uVQQhH656NQ3zzI0IF4VsMJZIVjFtRM1JWZ0zJ9vtqb6mThI"
+  },
+  {
+   "title": "nationthailand.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6z-7IPl5Kfm67eigmqZoMAOX05meir98DO2wZbhGoDYnIYuxEYuRvF8J4nFkekaqIKEraWgO7oXw-R5svAqQV2h-TccoRzwF4896eKk6rFPqBIcI4vW4HuNa4FxgwEurHI2w5fGQTBA=="
+  },
+  {
+   "title": "pflpetroleum.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmlr80D3azaS22qitFzsw42sb5y45fC6Q6b4YGbuAFWRVdvarwYIKN0yHHvbLbLHIOIGdNgV-JIY8pJpi559eM3xsecT2JIpQWcQ0ibBC8-NzmNgsVH-x4bURHB4ElDhlylKFrb_j1YwgnAI46eHCSuytPsZIANHY="
+  },
+  {
+   "title": "worldlinebrief.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo9KmjcL6RFazTWhloaFzirb3jlnlInS7GArzIovzwgYUM5dxo-A6vuQjGBZxo_i5SH5yDarw_07ufw1hCVxN8gc-awvi-EZ1zxk6zVv2lhRyGoBM3ITxQ8LlokT9GC9f7HJFPIUZ1laRTYXZ8DYkCcRgkcN-UmSpBSeSH4D5d7OmuspQCXwQkopi8aUXR"
+  },
+  {
+   "title": "rediff.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1_HzeCWhoBO1_jCk5RSXvDDzyjCbzc3R-dL2lCXmz4mfi7B1jBZS6N68JMetwwGuWVM3pRC47LPpyQp6PYkn1fq-hzShEWZgGtUKktVWF2GS0a-aZA-kpHtYGX3R8_1ZntZh5oL3ygb8Qa3veazvekG0cxqLygzXyJle2LDihS5csyKsUqPZHiLQ76Oe7xuE8gxIUsUoJwO-OnecP9VGKJRgcH6v0rfkERU="
+  },
+  {
+   "title": "ledger-enquirer.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK_nd-iObbzp6TXKkvZ_Api7j0H4_ajgFsctS2EFz1xGUBSt78SAAapmk8Sra4qsmHYxA8Yt5zcA55pHeKqnUk5OM99CnYGLYVt6jWr2XRMajprs7Yd8ZhMz1rHE3QXACVyWXRoiKTqJ7IErlZZOvDEhgCbc99CMqEfUp3FshfHbG6gw=="
+  },
+  {
+   "title": "npr.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhK7GW41zI8PpyIwoFNChmYp3EvSlcLhHh1bAE8Yn6hGUIJcWBhcaxxKSIejd9B02G3Sk18GhMawQP2syB4Ic38YkMdiFy8eavhnJZNwlM8wrory8DkgNrlyfdWrPl26E7VkUkWwU6VVctTXbSNUCv9vC3AKe6BAD1rQBOWbGNWkiSTkXVbjiWsapyYSkijVPL154UI9uh827MEbx81IDJcc1snpvq9KckTwfFXQgJ"
+  },
+  {
+   "title": "theguardian.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3fwxq5yJpYIPbhbzwcuNZlczDP-k25tS4bdaLzwvRlqDGmcQHww2reeH8SzJbhVvjBMwJvm16qpbeF3o20oFJQofGIubjEyO4iscQZyfYaJ-C-w1ZF6ec77pFY1t_UWjzLx3Qw-y8csNyxaao-iKH82sa1hTjGT0e7luTKZwkvWVT7dXmGovmZPtudg=="
+  },
+  {
+   "title": "tpr.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXrvnug6xFUtDH9N5LoN8RvUVXRCWU4pjTlqXqPp6G0CRGKDyRT08fsCxYVtCMtxHgfPJctsfIL1LBewrL4V2kDA2r9Qlk3MFCiyPsa5aATWA7EVZqh6blTlkzp9o-0Gd8xLH910UrOpOpklcsO9cLbq_TzWgVitxEQLzbrnVRoEFFwfhc5HxU20pNqO9FJNcs2PLh4WkPmASXxJU4lpINFQ=="
+  },
+  {
+   "title": "aljazeera.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO6bstdUyeK3M4qZGY_JoGevEX8-5NYORDHDXOzu1hB9cblAh0v2xTqf6xW74ZBpn4NLb2SBrp6pqrm2xiB2UP5_7h3YlV8E953dP_ADh_T2Z8gM-Ffm_DBv8v1pwlbg34PJwB4BO6wCdqjagr7IO2uQTID6hgw5budnVqlpre5NX-0aqBIuh-l1IJ-8IDjxQzzJzugNlQKBzAX3HLd32XJ-wxORI="
+  },
+  {
+   "title": "asiatimes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-BniWnuQBzpkhJNOug3DN2Zeb1VifaEpWOfLJ4iCD_kOW-qbkBylN4eqSrCHmXXHUNWJJK-VN_Uot1u0aRbkiu0_5cmrV0HO6z4vwNlnWpHb3ASxe5hYCcSrkDfyDNOjdqRMMY0tDSw=="
+  },
+  {
+   "title": "youtube.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNGeYqsAp_Sby4GEefn_ZD53CJoZirmxK2BsaLiZlVnT_02L8wgm2trDX5AcmWHz0x1YIySX8i-1taZJZrS-Sf6YjWLgK6HNhpn1bcXh5S5ycCLeNa4IG6oEFapGVTfT04"
+  },
+  {
+   "title": "tlt.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8LXWxpiS40TZPYKpus-Mrm60Qn3KYxJBT95RBNE8ciO3KlpkVBRIrun6tH9cxSPrTs9zRXZSGPZIVOUqNpanwDa7qBzpLFmOi0v-TL4MqjEg7lY_8BXnqaxiMuWb7O4GEX3ZEy9YBz8kYjCYJByQ7o0qMwRGN-4laKhcCV5R6cOs="
+  },
+  {
+   "title": "mean.ceo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzIxKnqEXDGPDtj7wlfPDPLo4lIe3aNjkeFMZoq4OSY7zHPVnzMOUxwof0YfUIglOU7Qg8yJLhCuHfiHzoAQTZhMu8g5lALm7RSV-mkPQwbbBw4nV1YTd_v6Q774hlZfYlvHrHIB-l4oFWFdeprUehhx0cg8t_"
+  },
+  {
+   "title": "fosslubricants.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtt8HZYwfi3JiL552gwChjLratdzzfhelu1ZHNrFSR-ZpxDn6ascD2BvBnDffLiUcgAx4hBzEwHqsjlcIJO2kOXkdlEf_Y5ICCaAZ4qPfS4NnVTxzVgFBibJ_8A9ezH1QrIWceKonItsGrK4GEBZxR-oIBVU-KI_6NyG8Ack3nF4bs4YRGQ7A8VgApXUUAMh6cbHves38NY59pSmlLqtjJ4ZCU4HCeDhEWogLMvKUmErApAKgufDngLgPWs2T7HcFTiyisgIU="
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHunmFfsk79ny1Q142NaunTGRqXdBs0CCKpWkIsfT-r-x3pvEZNYdQ2AJ-Wuks5y27Y9KEJevzpqUihcN4j8deUfvKln_8XpGL8lN2KFhbwuOYz_a-7e6rzA-JAAuc3QM8hU-dHUagTdRXAPw=="
+  },
+  {
+   "title": "thinkingonenergy.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI-wbUsvQwGW-raKJSwmwYYY_FiYxhf6IjHPgfC5ijs57goxQdFwwGHX8aakx0QqjrDzIp1AjnmWsvY1BgnLjea0X-OWC6N8u5Vx0I0rqevw37Aw9iTsDwHThkVTaLTRTbXj_G"
+  },
+  {
+   "title": "seekingalpha.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7azkd-GZdP1lwhrUYqBmYqe9Zzf2LXO71bAlsQgFYpU_x5WcnsWp6l55_DVpRquJiFavL2CdUbVgu1qyyN_S_e1l5Gs1nq4yPN8PBmKl_L7THUiBqOnYQCi5NcaM0zOxc2XHe3aVl-Itx7xxy5S55sSLcJwsC5Ck8lPJEntP4VgZrKUjrLKI="
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMgt-CXJ4KJRaUnXarXF9m_yGsVCesZRVkaCW0JWPq-yvrrIhFW1k8gHzX6ZdRRn1IaVesE5DjDrFd4J8WcJnZWckngE4uGm8TcGYubOftAa2SwHg9VIEvBvvRucZ6ftagNOAlWAtGVZw25ZnZN7DwrI2VzE3b5s0nMgDPBoe4-tiBmEWGle4XMdp0r1bWYy4b1UQfTa47cVK5XFtfg2EcLoTfREBGCiCerq7-knLcfTB8NP8IHEa3hRvCulNK_Vdj3Wm-R9DwTOHnvZijrYRMYM3AeA=="
+  },
+  {
+   "title": "247wallst.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUwKaaUIb2XkudxkyB49p5H6iVeT0O3CYUJtQ1x2HnLWD9mAFkEy97TZCj-MXxgHAEo8xmLW5S8f9ofY4T6ZeeLV4aJKS3BjoQHf2hEkt7y3eBPpPUgJCqCLLt6bRDS-b1-Afmy78gy6nZ2uY6biPv7e1sMxA6pDAEmZRkgB2SbG5EKX8p6Jg3Ky8j_H0ndfHkUkZj4d_S9bqTHp21zBRtUY3Ay2MObsJs-1JQzSHmLXILGe2ANuA="
+  }
+ ]
+}
