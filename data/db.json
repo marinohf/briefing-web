@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:39:04.856Z",
+ "updated": "2026-12-07T17:29:04.429Z",
  "weeks": {
   "2026-W42b": {
    "start": "2026-10-12",
@@ -1464,175 +1464,6 @@
   }
  },
  "days": {
-  "2026-11-15": {
-   "date": "2026-11-15",
-   "generatedAt": "2026-11-15T12:56:20.251Z",
-   "items": [
-    {
-     "title": "Colapsan las expectativas de pacto entre Washington y Teherán sobre el tránsito en Ormuz",
-     "summary": "Declaraciones oficiales de la administración estadounidense indicando que no necesitan un acuerdo con Irán enfriaron las expectativas de distensión comercial en torno al estrecho de Ormuz. Esta situación mantiene paralizado el tránsito normal de buques tanque y reactivó la prima de riesgo geopolítico en los suministros globales de crudo y gas natural licuado.",
-     "region": "Oriente Medio / América del Norte",
-     "importance": 5,
-     "source": "Investing.com"
-    },
-    {
-     "title": "Los rebeldes hutíes lanzan salvas de misiles balísticos contra el sur de Yemen",
-     "summary": "El movimiento hutí ejecutó ataques con misiles balísticos dirigidos contra zonas de concentración militar y depósitos de armas de fuerzas afines al gobierno yemení en Lahij y Adén. La ofensiva busca quebrar las rutas logísticas terrestres en las proximidades del corredor marítimo del mar Rojo y el estrecho de Bab el-Mandeb.",
-     "region": "Oriente Medio",
-     "importance": 4,
-     "source": "Institute for the Study of War (ISW)"
-    },
-    {
-     "title": "El OIEA advierte de la falta de supervisión sobre una nueva planta de enriquecimiento nuclear en Irán",
-     "summary": "El Organismo Internacional de Energía Atómica informó de que desconoce la ubicación exacta y si contiene material nuclear una nueva planta declarada por Teherán hace más de un año. La falta de inspección acrecienta la incertidumbre sobre el nivel de refinamiento de uranio y eleva la tensión militar preventiva regional.",
-     "region": "Oriente Medio",
-     "importance": 4,
-     "source": "Reuters (difundido en reportes de Iran International)"
-    },
-    {
-     "title": "El rendimiento del bono del Tesoro estadounidense a 10 años escala al 5,15% ante el repunte inflacionario",
-     "summary": "La rentabilidad del bono del Tesoro de EE.UU. a 10 años cerró la semana en el 5,15%, su nivel más elevado desde mediados de octubre tras subir unos 30 puntos básicos en cinco sesiones. El movimiento se debió a un IPC de octubre peor de lo estimado en sus componentes subyacentes, consolidando expectativas de subidas o tipos restrictivos por parte de la Reserva Federal.",
-     "region": "América del Norte / Global",
-     "importance": 4,
-     "source": "Dow Jones Newswires / Morningstar"
-    },
-    {
-     "title": "El gas europeo TTF sube un 12% en la semana ante caídas del flujo noruego y el pronóstico de frío",
-     "summary": "Los contratos de gas natural TTF en Europa sellaron un repunte semanal superior al 12% hasta situarse en el entorno de los 91 €/MWh. Los cortes de suministro no planificados en el yacimiento noruego de Troll coincidieron con pronósticos de bajas temperaturas y almacenes europeos con niveles por debajo de su media histórica.",
-     "region": "Europa",
-     "importance": 4,
-     "source": "Trading Economics"
-    },
-    {
-     "title": "Inauguración de la 49ª Cumbre de la ASEAN en Manila centrada en seguridad y comercio",
-     "summary": "Jefes de Estado y delegaciones gubernamentales dieron inicio a los encuentros de la 49ª Cumbre de la Asociación de Naciones del Sudeste Asiático en Filipinas. Las deliberaciones prioritarias abordan la protección de las cadenas de valor internacionales frente a la creciente fragmentación arancelaria y disputas de seguridad marítima.",
-     "region": "Asia-Pacífico",
-     "importance": 3,
-     "source": "Prime Minister of Canada Office / ASEAN Media"
-    },
-    {
-     "title": "Bancos centrales europeos y asiáticos aceleran la repatriación y relocalización de reservas de oro",
-     "summary": "Bancos centrales del Eurosistema —como el banco central neerlandés (DNB)— completaron repatriaciones físicas de lingotes desde cámaras extranjeras, al tiempo que un 25% de bancos centrales internacionales evalúa trasladar custodia a plazas asiáticas. El movimiento responde a medidas preventivas para preservar liquidez frente a riesgos crecientes de sanciones financieras y bloqueos de divisas soberanas.",
-     "region": "Europa / Asia",
-     "importance": 3,
-     "source": "Global Finance Magazine"
-    }
-   ],
-   "ai": [],
-   "markets": {
-    "brent": 95.84,
-    "wti": 88.56,
-    "ttf": 90.96,
-    "us10y": 5.15
-   },
-   "tension": 73,
-   "sources": [
-    {
-     "title": "monetamarkets.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC7DJXkToO9khIiTMpn_9xOz5QDT1wotwhNNBgdGbl0qzRjJTt_rFmY8AmgvNTwuS0ZB2ZG-TUG3JJvG1mHsxidZAZjhAGdFkrZjYwgrwH3Fi3NNfZDdogmR7KwviwrtWq7COviTgFZ0Bd2vHoam6o108EFk5KcYqX_xEr1gPnm_yj7KPYSua3NgYgHwyR4xLGQRliOkNfj5uKjwDoE_YsavH4DDXJgC7tHtfIagp_rGaUaSn-N4o="
-    },
-    {
-     "title": "investing.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXdFl01HKbXCtXloO9IkbpNLBWEBZFt9s6y3eAU5Ow4B3LeZJyejA6jhmORhdKNBC5Or5xTWpkQAAQgJ6vNcrp4OcVehMJN8HZFyJBPJgVcYwXx-vcKRCXZHbj2k63bgUh1w6oOBlWhHh9u8xvi3Mq5atzPSzR2E9tLYrIZoeKWzl-"
-    },
-    {
-     "title": "financefeeds.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFrdz0vprohirXjQ_86hX_t7L8Z5Grir7DXDvO41dhu7dpqwzy4rDpGst9GvLFamoTwQhK0Fs5j3tsQx41abJpvfJF8lfn--Nz8wkd7rsE8sbsQAEL725-htOYexNFyFEUJVWvxTPbm-7uXlM64qO40ArC4y2ikykydN_6BtjVNA3Chw3OOd8Ea5j-VgzLVWMMNLI9VxW1KR23-aPLNgfM_w=="
-    },
-    {
-     "title": "ethifinance.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyiod6D8jqxF-yem6ddppqWTbsheUWRDm6gpDlIWFkbEKaWVZQz6LDKu7V511UhmgiOTdU7IiT_fiZKcUco8EKayjJdGPfBorggFcMsHlkXa8hEjET3igBMyXeDSfP8bCTtAvU593sDKDcfE5E2gZNB-kZ0KMMfdtf"
-    },
-    {
-     "title": "understandingwar.org",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaV8_wpKVhrNemnc-Y-Q_sxNDUW4_6CQV9Y4TM5yOGkF2BGFFRVboQcQoalA_hEV09tvNaNqztN0RhMc1uheBRydWNZJB0f1p-wZ7veijgvxd9bPyEdhWoARJ8cu3x424dtBhjF3QY02LcA4NzJbe99rtvGDYAQOaqIhqKof2hyelkF-A="
-    },
-    {
-     "title": "youtube.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8KPaedozlZc37cio6bnd1JTKAnb-N7BTjpCuKJ-84zWQbAUZU05LfAHQUHt26fJ__H_o254jXhN6-FQoYHttXUk7tdJh_66tpIOh1ZvmIczc2MNQujCqEgsqsh4yH_9c="
-    },
-    {
-     "title": "nasdaq.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa_NAkRVk7avDJ_fXe1p-_r8i6mIkbYUoEtEI8Dqkf4QGSaASLtgOqHOho_guD50rEjIcUcN-HvkGPvLXuh_0lBnTmchGSyZCqoOypJPRNPTX7xDHIr4Ql-pp1vrOW1NStC-ZNF9NbP7Y2Q2vXMunqwmtl"
-    },
-    {
-     "title": "factiq.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQOqiP4wEs1-ELJvb4xeA-q9ayCB2V5YVNkqJd8OkIn17djb1Z7LIESFwrZCGdSxaBDAJyJzeS8Nre3Ej8PFRsAiosc41uyEjNcW8sGSNj-rrAqB_dcY-MpF4o9ikpyhDhCxTB652H35y7WwAtWQKv_9R5R79pvXC6kejDzhzOP80gkbpHjBCEvUn6VUEx_9-XGowTRyNU7FbO9s_VI4XquGSK9lxDxriA"
-    },
-    {
-     "title": "morningstar.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUThh3dGZ07MemGfvO3Me7j9tJJbq23e35GRPVl1VcPsgJSoVZzoqj2jB7L1XdTkqgHfaG4c2gth4EjkDiVT9C8rinUSgoaynAts31LF7ItanoHABFkL4dAhUcUd330ts5V2yzJR0liauvf2ffKiGstYpXSNl-GlU9_g2VrN8Qz9dkuiNwRZ1aOznk-OLTmbj1gbfYE4R2GLSNKCiVV_7Wyi0FtPz3"
-    },
-    {
-     "title": "tradingeconomics.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXooLfmgMB5bsRvNlZdkn1pLwOqgH-jdAnhEMK3JQhMsja4KujCMa9WkrFT9cFeDaUYaH0t4T12kE1DiNV8NOEgz4ekyZxphI-eEH9LGi_AVKKxXg55kP6E84biJVOSdE0U_iFBWIDHSyK_w=="
-    },
-    {
-     "title": "fabrico.io",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm1BGDSZ1buhyEKbmFR8qqtGL-p2FeyJYZBQPFpMsyTj4WBI-8KeoAK8Tuwdq5LwKjVlbwKW6hlaNbvnlmBLi1dZ4K_GFmkgXxnMqTh8QEbJLUg-hbPHXqguyudNxuZQ7plvHYBWaxTNPxkohTjfV6UpC4LVik95ZgssAJ6ne10m8K"
-    },
-    {
-     "title": "pm.gc.ca",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWvsST2zD6-aw0NcSIpZyPpW0p5xrGGWae7SEXcHEc2xfzWdhKo-kAwj5ee5sWUP4pK5FRJ_LUdD8h4V9u-zDp_ZXq-22P6ZZy_SAeqi4tdqKB6JcR8_fUHOs2Ofij8FUfO7QwmobaeED-LyQS4y23Abag0Rriw58N6FTUg0Tb85RKQTNE"
-    },
-    {
-     "title": "kpmg.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiQ546UF2fuM-B7rzEg1WtkCkkcrUCpOW8ns9-sV6LSaz1ghhMNfXM-tQvuTnyWmGUMyrx1ETmNZQ7xpT-V4MyIklxADlv_GVPkXthxH0kziDjAINqmiW0BrZfQxfYKxMIs_1YDB03YDlVSrYhbdebnLgYBvx4NOQU2krUGm333WLVLTVzzHr4gWHu"
-    },
-    {
-     "title": "kitco.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzPKRlLUD8BnxdopBx0KYtXUlgNYEJTr2xlDq2sIGw-VKpyNZVWjbA5xVfw_CWWqU2CF5nhwNW9s-89RMi3LIvwv_79cyI1z1XqEbcKeXCyoDLsKLSyKRQ8pxUix5E1CHwm0eRSK1-wJuEPmDMXR66NHZ0HWqnYPajIp11JjwfUBF_JYPDHGcMJatknOU9amu0JGXx9kZ0SCGzOQRmO99VjnCwSq9FnZc="
-    },
-    {
-     "title": "gfmag.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrtM0n18jBu8zAAjtoW9KUtOGwVytYpHXXVK-vp7X-9irGvcnveqnsaycCUMvn2S13CockqhxSnrTO1l6cjDCH0U3SV9AI_5xUJpy-apKdV77teVEGHas8fhi6NXQiFoPgomDohRcoFOl9m2aR7nSr5qlPr3TMdAAMPv1HTplO"
-    },
-    {
-     "title": "federalreserve.gov",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM78reqS0Fh8na-PiuDSTHbVA-rnYaeaKrbx_yfFhyVdYdmt17QbspJKAr4gKXwschbeNxvuST7hcGoz8qBtVQBR-LPSqnB2rCTn5yfadJysxEArzNW_pJmWwh9FOCH7ou58jLQhulb88vHLXPhnLrUd3UU5WRu02FCVg7SaCYusdM07qYRCSdjExOtMZkfDPUUT0Lb8_DojuNgnu19hteYgUlTmGOBbfKW7d4jzZS9HFxASd1c5YeMpLMYVBXaTB2qBBxyQ=="
-    },
-    {
-     "title": "theguardian.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBICyvjVPR1kkLCo3wUjNJXAUDMkoyKg4PbyW5RUFyaxXzSjhhY6dsCuIjqrSRb1sIIR93URKw5IPM4uTsBEA1gAuQkB-TFQTY3ztJgliXC9Ei5fEQDzm8sun0bq2KPN5Cw8O5ES2RkOkSR4cqdxOuiw9ctm_WcYAy_Y0LFWjpbfZcZwjp"
-    },
-    {
-     "title": "ai-expert.co.uk",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5k5bhqFVMfYWT3duGgSBOlbFhItq4ymtpTxZxhHM0ExHtt_uV20d1VbVIxCC-uEdAF93x5Va7Gd6pHExlNw9Q5tp_O_bzCF811jx6M3eULqvjxsTtX0R67xgq1sqRHpqWVkvKhAp2MSDLBzIp4J5IwMxvOCoM4XQiAZhqF0pFMbqlUbkMsebDWzPv"
-    },
-    {
-     "title": "fortune.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG62gr818sS--HcrDlqGsvSAhc_DKo75czKZBCnvES__ZK6xSBJumcOywIHQTITr5uvQNazIJNUeWjnnV1V-gEzDDIl1vnM3ooomtlKCuPugR1LIOkTEQrL658gNbAYN-715hCH4eriI5l0JlamjdFwXLQbVC30L4lxTk05JgBu1M6dZA3ZpscLBk-qHUXD0E-V6FGJITP3"
-    },
-    {
-     "title": "reuters.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLy934wwFRPkB50zms5n7nesM9J-5YeO21fmlIpQzlHZTXJePg5iWBUrNoiHiITIvQo5NefFj9740jEAU4OhfMvRbwoCtqX4WIvzE29rd0XWlyAsacV-Rrz7fF7L9ZBWYJXNeafY3vRrP2R3yz-vm1M30i3BTHCIXnaFUGoC_t312BYdpyMpo1R2WkKovb1C5fkyP8Lh56lq5WfatigUJxnsyJvT1t9VqEKiEpHGAbfrRh0OQo0sm2n7nnrg6fZzIqsS1V4iyZvfg9Lr0kq4yW9XfRBYsI7jJtKcl4toN66yZozRkyxpDhQfe9S_JapLxI9mHo0ChacxK8-_zLTA9AhsKqqKatZNWHYcjZKd9_MdLE8FZgXa2rtUnc0xN7uI64DA96olszMkULjusklyPIuMxK8ysxQMglRG4FlM-fMfTe0aA-Q9Vg-Oe3KnB1bJweGDfET-wFF8PfOIaXqcTkEL0yJZ-2P1NM9eWZ9_SndAanTPrGqzyt6A=="
-    },
-    {
-     "title": "theguardian.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5mFCioH-G7-ojpDjLTan7rnPpyyuwDWeuZqRNDNOuWzyFhV4etMHna1h3dpDQmeyNP_ANOFfNR-u7rqBbbeNEqYw-YTP3D81NHB4W3g0xm-xW4XTdwbtsw5p54STYOtQXb6zCyr1Qc4dFjL2m9X-Sr5RNpPUEDGukB9-esoFgr_Ylww=="
-    },
-    {
-     "title": "capacityglobal.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW_uNutOcpMpCctCIA1Gd-UPkz45FUbIRyjzL_hrMg1fFzDrwKN8ly_RQwbkVwFcRZFcibqN26XATuKtm0N1Boewd_NKZvBJCKtld6eNzXOTKV_PHZVXy2hiY59lgvwaT8Ve-nm36URFBk5UYBjLa6-Qx_PZGxcD3UzPC3k0CTOK3ncJFpLxzpt4whCVbjqM_fksSVFf2PoJOD8tFySFhTlhVL6GPE59ccvx1Nyf_R"
-    },
-    {
-     "title": "aiweekly.co",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs-bRQrbuXTf8VGKrJySZweCn6eAsQmrpaw6lEUeOhgmV30Q2f59B32w5EhQsmkiCIlAg7gQbezk8VM5OmYzGZN8AJFWa8GGCbhPaIU0Tqsoc2aO6akQY="
-    },
-    {
-     "title": "casrai.org",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrgh18Fyrw0tgT8eerUwqf2HZX2SKKhaZkeIQLQzylnFtaYWgKNExQkhG0j7KFuPWRY6nR4Zsz743FrTJVSdVNsB3H8JFkIEsdMRF3WrFbfoTH5HQwG0RL9eqYHmxG5cBqxeG5X7Nl1wR9M44jGbDbVEkzQKQ6ZKZeZoL416Y2lQM2QA=="
-    },
-    {
-     "title": "bloomberg.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHipl52j75WQLwBMLvvFJIiOvgogf11VHlS0Zs7W0p-17txxGip3OJ7zzfURwrP2P5uakXCUQSUC4_tlhscLuaTF6K7A6-sJJkEtQGs2HzboZZYn7U5q6i1YRps_m_dEXuR9556WoIZ6INmuqaxo9PLv2_M7163O3rmdT84sdTVW-qKYs2gKBfz5b_Bm6kFAtgLb7kiZbJAsjLnjPU4t6MpqtYal09ldRB-RbU0"
-    },
-    {
-     "title": "ycharts.com",
-     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXtvNZOjm7TfFGjyt6EYfT09xBJPQJ1oQ_UZVov8LXdB99jCfjC7QSdE_aYReA0TFysPYu_xO_4ciIhMfBybInnVMuTCVtecYEvpoB1A42uBLABoB_p7LBJ9UoNjAwF6f7uZDL9ZvyxUgR"
-    }
-   ]
-  },
   "2026-11-16": {
    "date": "2026-11-16",
    "generatedAt": "2026-11-16T13:56:31.425Z",
@@ -4872,6 +4703,158 @@
     {
      "title": "247wallst.com",
      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUwKaaUIb2XkudxkyB49p5H6iVeT0O3CYUJtQ1x2HnLWD9mAFkEy97TZCj-MXxgHAEo8xmLW5S8f9ofY4T6ZeeLV4aJKS3BjoQHf2hEkt7y3eBPpPUgJCqCLLt6bRDS-b1-Afmy78gy6nZ2uY6biPv7e1sMxA6pDAEmZRkgB2SbG5EKX8p6Jg3Ky8j_H0ndfHkUkZj4d_S9bqTHp21zBRtUY3Ay2MObsJs-1JQzSHmLXILGe2ANuA="
+    }
+   ]
+  },
+  "2026-12-07": {
+   "date": "2026-12-07",
+   "generatedAt": "2026-12-07T17:29:04.419Z",
+   "items": [
+    {
+     "title": "Ataques a buques cisterna frente a las costas de Emiratos Árabes reactivan la prima de riesgo en el Golfo Pérsico",
+     "summary": "Múltiples petroleros y cargueros sufrieron impactos de proyectiles no identificados en las inmediaciones de los centros de embarque de Khor Fakkan y Fujairah cerca del estrecho de Ormuz. Pese a la alerta marítima internacional, los operadores portuarios y analistas señalan que las exportaciones físicas de la región han logrado mantenerse operativas en torno al 80% de su capacidad habitual.",
+     "region": "Oriente Medio",
+     "importance": 4,
+     "source": "MLQ.ai / Reuters"
+    },
+    {
+     "title": "Irán exige a la nueva administración siria saldar las deudas contraídas durante la era de Bashar al-Ásad",
+     "summary": "El portavoz de Exteriores iraní, Esmaeil Baghaei, afirmó que la caída del anterior régimen no anula las obligaciones financieras ni los préstamos contraídos por Damasco con Teherán. En respuesta, el Ministerio de Finanzas sirio rechazó cualquier pago al calificar los compromisos de «deuda odiosa» y amenazó con contrademandas internacionales.",
+     "region": "Oriente Medio",
+     "importance": 3,
+     "source": "The National"
+    },
+    {
+     "title": "La Ley de Autorización de Defensa Nacional (NDAA) de EE. UU. fija nuevas restricciones estratégicas para 2027",
+     "summary": "El Congreso de Estados Unidos presentó el texto de consenso de la NDAA para el año fiscal 2027, incorporando partidas prioritarias para adquisiciones militares de alta tecnología. La legislación establece directrices estrictas sobre la cadena de valor de microconductores y el desarrollo de inteligencia artificial aplicada a la defensa nacional.",
+     "region": "Norteamérica",
+     "importance": 4,
+     "source": "Today Markets"
+    },
+    {
+     "title": "El dólar estadounidense se mantiene en máximos anuales ante la inminente reunión de la Reserva Federal",
+     "summary": "El billete verde consolida sus posiciones más altas del ejercicio en vísperas de la reunión del Comité Federal de Mercado Abierto (FOMC) de los días 8 y 9 de diciembre. El mercado financiero descuenta la posibilidad de un endurecimiento monetario de 25 puntos básicos ante los persistentes datos de inflación en servicios y salarios.",
+     "region": "Estados Unidos / Global",
+     "importance": 4,
+     "source": "The Worldonomics Times"
+    },
+    {
+     "title": "El Banco Central Europeo evalúa el impacto de la rigidez de costes energéticos en su meta inflacionaria",
+     "summary": "Representantes del Banco Central Europeo advierten de que la persistencia en las facturas de combustible e insumos complica la convergencia de los precios hacia el objetivo del 2%. La institución subraya la disyuntiva de mantener tipos restrictivos a costa de frenar el gasto del consumidor y la inversión productiva en la eurozona.",
+     "region": "Europa",
+     "importance": 3,
+     "source": "International Banker"
+    },
+    {
+     "title": "El gas holandés TTF retrocede hacia los 77 €/MWh ante la mejora del suministro global de GNL",
+     "summary": "Los contratos de futuros del índice TTF registraron caídas del 3,5% a medida que aumentó la llegada de cargamentos de gas natural licuado a las terminales europeas. La menor demanda en el mercado asiático y señales diplomáticas de desescalada han contrarrestado temporalmente el ritmo de vaciado de los depósitos subterráneos del continente.",
+     "region": "Europa",
+     "importance": 4,
+     "source": "Investing.com"
+    },
+    {
+     "title": "Arabia Saudita recorta los precios oficiales del crudo para Asia por tercer mes consecutivo",
+     "summary": "La petrolera estatal Saudi Aramco aplicó nuevos descuentos en los precios de venta oficial (OSP) para sus clientes asiáticos de cara a los cargamentos de enero. La medida se alinea con los informes de la Agencia Internacional de la Energía (AIE) que proyectan un retorno al superávit de oferta petrolera durante el primer tramo del próximo año.",
+     "region": "Asia / Oriente Medio",
+     "importance": 3,
+     "source": "Trading Economics"
+    },
+    {
+     "title": "La rentabilidad del bono estadounidense a 10 años supera el 5% y presiona a los mercados emergentes",
+     "summary": "El rendimiento del bono del Tesoro de EE. UU. a 10 años cerró en el 5,02%, consolidándose por encima de la cota psicológica del 5%. El encarecimiento del coste del capital global y las expectativas de tipos elevados continuaron restringiendo las entradas de capital extranjero hacia las bolsas de economías en desarrollo.",
+     "region": "Global",
+     "importance": 4,
+     "source": "Financial Times / India Today"
+    }
+   ],
+   "ai": [],
+   "markets": {
+    "brent": 91.63,
+    "wti": 83.15,
+    "ttf": 77.25,
+    "us10y": 5.02
+   },
+   "tension": 63,
+   "sources": [
+    {
+     "title": "tradingeconomics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsi3dWdxYKKfZNRkWIP8tCMly4JrHbcpo-kSJc-Ra_ddxtRoGH-p2ybBLexiCOdIKWIOGvnvsD3VJRXFihEKmuuYlf8RNYSkvVCafG8KOgXQwN93-S-1JL4jWrY_aZMBom4ufX3rRKXy0B1b8="
+    },
+    {
+     "title": "investing.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyAgODNuusxjiosj_-yUckOQ-7KJvWFSeY87COFpHZ-qrPCF5sf7ipQfPxqe_xxkrR15IhPtkM0881tRjwfprqWOAHO5MBRpSK54hm4v4cQO_vxEtvkcrkCbsgU3uSHOs1JRmzb4X-yeFKtEUSh1nNf8jO4-ubcv7RruFXdiatAHUCvpOa68vUTQS9SItCc8LweuGIupaATT1uu5QJKPNJfnFpLPQO2M131rWerg-gPNLI0iovdk52krfOnmqusA=="
+    },
+    {
+     "title": "mlq.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKRUUZd3vUwcOWd_v5CMnLHSgTK2J_kWwOwk1-w-XuFRwvhsgZyPNXj39H-z3FV9kwOq_jYoYJlVBanWNUggXdBgzVolK2_gc5JZxk4TVzpcbDF2Kc0bV28Cxpwo6KI0qQ4QYf1GLH9sYmn1kj24m2X4tVzyXusofBamiqXnXNWNl4dCHQuBYjsw=="
+    },
+    {
+     "title": "enabbaladi.net",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkijrcaf-R2ULR6fLaEVZCki2PRX03-OTG4eN3blvRb60FDc40dHe2hRSFifLcLct5jNqxrHhK7Lij-h1FLQAbKVpiq06xrqNVekizFukqSot9Ubv5G1SpoeaThBo5dLmc8FEgu95GP91W3G5rZ3DqRYPAilPEihAtbqyVLcS_XReqO2fX7SjOClwkeBHA0843pRk="
+    },
+    {
+     "title": "thenationalnews.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfMkiBkw-eyQpufq1kaHJsBUg-Dmj29R9005Klx80ZikwMg-cWQedjo8Nk2EAVTDg9oA2oluFjGMaVyoTnI7EQCbsaWnIh_cHb3ybhBrIalh3vgSSECcwUlKa_KkTsF__RXNLRHqigQXrM-Xb5cjFtJ-YXG_P0Pxr-L0_8Q3DQyShVKVzD99q0jrESaCsV5KxA8M7yWQ1sdXVzFDvDVyGZECHS13BB2gvAq_EW"
+    },
+    {
+     "title": "futunn.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlAkKLBDfAsNW9CQfS4en7ISwXM8EvhfyHjd8Ad8YfrhM6wT7CXwj0aJghpDPhJ84YhMk3FnEQ6MpaPB9YwPO3tcrhW3kupExsvphkyb2Aoqwh90qb1X4IlrbhNe3nAdnqWBSLEG0zyJbVdgzOLUoCTP7qSQPfEpvchW7Omo05O2jLBMLUIia2Jmoha__KGMgop-9TLDElUOaJJR-Y3Q=="
+    },
+    {
+     "title": "worldonomics.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELKGS-X8gWLNiZKGn3dWC6qlzKNGIXTKSk1UnFMHpDGofERnqqBGlgQLiug8vs6uHn0Mndh1lOt0XKTWDsJGAuvBJkRq0-Ui4qIa-tL6TcxiZno1vqA880wG1X5O_UmECPve1i5ptuSJEwtG-L5XWh3OCD4iUq-SxZr94cEljDKnCOG6knBXngO1YQDuXNfviLpsv-_cyzPB8-n3DUXz51Gv5TI4lVsj__WUncdarE"
+    },
+    {
+     "title": "internationalbanker.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEXCoRIh5Izejd7N6oWvzyrstp4nk6uXSZnJ6zgb_kmnLIh9-mGFVjpTKeO4y94KG5R4xafkwQH5chpz_qXQEQ1IVGGfqnCNEiPAPv6ZjY4EMCc_4Fa9v0Xzpi2Cjrf9vXU8Tgh75BtNAjdrvSoc-TkDhp_gTSuJgzTUDsPz7xwXvjRl7LklqOTKs4K1FViyjUFX-xgA=="
+    },
+    {
+     "title": "tradingeconomics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpAUgCoNcNaW4CLGtbb2N-BCYdRuuhQ0LfP9LX3YU42g64dGyoef28fmHdtjCiIUhVP4CdaRNI_GGgRVMukb4VOxzps7xM0ocTs9FFGvuvKXd7wFMJs1NtHsQ1ShMcFvYLnnWSHGY_1VooUg=="
+    },
+    {
+     "title": "tradingeconomics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ4RAOhpznb1btXrU8goIPV2AA7zW3c1nIZs0mgwPVmM2XFcwLm4yTqPODuVBUS5G9HAPCeg9q6c-Gwa-oClIaJw0W1mbd9v-ffs41m1tZEVk_yijiDUVSJ3fOPlH5pTlondScKlkmx7Kzojhniu-zl-_bWdXk"
+    },
+    {
+     "title": "indiatoday.in",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEN1-zmUVnDheeYdtQMlkFCBmYJH14AdfNllDBX2z6hXozq_3dJFVojUJIpxhgcmktyYJHOimUBRXnDCN_gQKnwRi54j--U9vuvq-St92NW7LknO7hm9GqCjXcMqHz6c9NDUF76-z2FnrlV78u2cDjrKCVGxzUYRV-P29_jrS8XpPPp9_5n01oTT-uktENoXFjVHs3wU91JtIF6eCS8tb8DB7HX_7fyCb1TUIFk65n2UNJY5joj2qP7tz82WyY53RkNR4ruDY="
+    },
+    {
+     "title": "blogspot.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHyetqRgwaQF1Nk4zVrR_J0be5ZCuULjv6P5Nd59H24CZRrFGzom7AKvJ0lMiuc14l4budGO1ZQVOXIj_qvl1W8Q1HfO7EzCINn5L-BU2E9xCutDcpluvRfT2UlgVgHly78INcM1Sipq_Q9kLDLRi5s5dHw8jIEgjUusYmyONoSDGX7i7bAAiitaPVEW4nx-DfMckv"
+    },
+    {
+     "title": "time.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcRT3NZt2WLRxyaa_pIgl_U8vsTn_jOqClI1rxZqa4hS90YmdrGD6-v7gyu6AH4E1DaWg0m0MN9FlOLgr8HDt3DmLK1DjMUxEeI_2bjc8rBrWJNoAPfkNtOH1OBnHSvI6zKh_GgCzvgMyAWFFMHxZICNeu5ALkhkdr9vqYqiA94dJQax8V_KsysAEh6wgLqLD4c1OCXHYQDrM7kBKn5UyDAQ=="
+    },
+    {
+     "title": "therundown.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa4Zj3QQIclsOHEQnXo-6hiVuMgZisDDScebzqGHOJEe7cB_4aXrWcraogj82U-LI1tWpxGHDffew-poHadXuVqYkHsYuffUOWiP42U9pbsmWwiUooc3Egz5IQYbZCRM9aR5Pz48xpiEYivaz5vyMOjfMnlYI0rzA="
+    },
+    {
+     "title": "insurancejournal.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDQ1AUa4sIA7zFPm_4rEewwi1zs3-eefTHyTr3mLxTOpCBIJ_M3Os36GM74sdCW2IKtqyQoh2IJzMyN3V4rK8f1n9oiwE_gPIqWE6RVpPNcgKgn3VxIvsDMHJkWN2-giqV-ZdCAAn15_X0a6argkAGyOSLZ5WfN90kMrcFbZEp"
+    },
+    {
+     "title": "prnewswire.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEHf2pyFJGnNffJakhmRjO_mGrgT0LktBuvyiBOXUy240S49RcUwHqCDsy5PXwSaceMnQJCG-FG6PlOnamUSoKdiA8WGfwT18z6UvR7zOg34Z1osofVpcsaIgEjEubgPvFnCsJlh9mVjFK1w9hAzpZKxuCSPZygUI5z1ZLztmEj4DrVASkNdpu8un3EjhjrOdp_H03RuHYxVfiKa6B5krZX4IXWL7Y8YStMKmkRts4jxVBKgm72hGQZlXcqQm5HpjPZ3OSEWEdVAddz3o-ug=="
+    },
+    {
+     "title": "vantagemarkets.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIrE9OMn77HHNczTWYiQmBM09x9gBuZeeZmOXRnFrHiB7lZufUeU5PuIIapRJYtSYS8W0HMHvarNRa38-W8e7_XHKY8eTQq6yWzW9HnhoIWbvoSCJIo4yQTnRbvRw5SbaG1cksqzemo_FejkK1RV8DuT-isdniDiH2jol4lNZtMMRheQu-6Wd9wQ8Fnhh5XiA4kFkygZJEBWULLWw="
+    },
+    {
+     "title": "tradingeconomics.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbt9hKk0LmwbR7UwNh88ZYaVJwlXGAtC2CoEPYmcdj7ayJIk8vtDwg5KA7HWx5002Vavjh_sYeto4BwhpiioI87kl6K3-kgJliZTQd4l_WZF4FIZl14HEOKS4RMnfvdi0srZNvDtM="
+    },
+    {
+     "title": "youtube.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFndkZR-4q5OqhCoGIBH9z55cTbFJTulmFdMq2FYU5aF43fBXV27wVUXJlzecNmENd-mawR6gd5OTiK5p_yp2w8AKyfG5_9i0DbqkdTOwD9YQLcQZtLZUjSXu6-NX_oISd0"
+    },
+    {
+     "title": "energynow.com",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi_UFBZHPSL6fZQnDKq2kggC3NQxNlfYm0yEaqglrqUbrY-6M-8o6VoJcmjHJ65ueWGAK7k-aeX2rhMRbGanT-E3VBS0PeyQ-tuqCE-KHg6DFB2BdKl52tiLpmRb9_FPdwUvLLlLTy--oZett8jPvdOhlQ3MCeIGv1ukW9mTvsoLZx13OrS_NouBIqozmLSj-2Np1wSBipBMatiIQ_hpCf-GFwghWZtwx3Ww=="
     }
    ]
   }
