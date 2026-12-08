@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T17:02:56.925Z",
+ "items": [
+  {
+   "title": "Trump amenaza con suspender la ayuda a Ucrania y retirar tropas de Europa por la pugna presupuestaria",
+   "summary": "El presidente Donald Trump advirtió que congelará el apoyo militar e intercambio de inteligencia con Ucrania y retirará fuerzas estadounidenses en Europa si el Congreso no aprueba la ley de financiamiento federal antes del viernes. El presidente ucraniano, Volodymyr Zelensky, reconoció el impacto de estas presiones mientras continúan los bombardeos a la red energética en Kiev.",
+   "region": "América del Norte / Europa",
+   "importance": 5,
+   "source": "CNN"
+  },
+  {
+   "title": "Ataques a buques petroleros y a un metanero catarí de GNL en el estrecho de Ormuz",
+   "summary": "Un buque de transporte de gas natural licuado (GNL) de Qatar fue alcanzado y sufrió un incendio tras un ataque en el estrecho de Ormuz, catalogado por Doha como una grave escalada. Las agencias de seguridad marítima (UKMTO y Marisks) registraron al menos seis incidentes contra embarcaciones comerciales en la zona del golfo Pérsico y Fujairah en las últimas 48 horas.",
+   "region": "Oriente Medio",
+   "importance": 5,
+   "source": "Transport Topics"
+  },
+  {
+   "title": "La Reserva Federal inicia su reunión de política monetaria con previsión de alza de tipos",
+   "summary": "El Comité Federal de Mercado Abierto (FOMC) comenzó su última reunión de 2026, donde el consenso del mercado asigna cerca de un 95% de probabilidades a un aumento de 25 puntos básicos, situando la tasa de interés en el 4,00%-4,25%. La decisión de endurecimiento busca contener una inflación subyacente que sigue anclada en el 3,7%-3,8% anual.",
+   "region": "Estados Unidos",
+   "importance": 4,
+   "source": "CBS News"
+  },
+  {
+   "title": "Tensión política en Israel ante la inminente votación para desalojar a Netanyahu",
+   "summary": "El exjefe militar Gadi Eisenkot negocia los últimos apoyos parlamentarios para una ajustada votación de confianza que busca apartar a Benjamin Netanyahu del cargo de primer ministro. Su formación política declaró que un hipotético gobierno de Eisenkot no descarta acciones militares directas contra el programa de armas no convencionales de Irán.",
+   "region": "Oriente Medio",
+   "importance": 4,
+   "source": "The Jerusalem Post (vía FDD)"
+  },
+  {
+   "title": "La reserva estratégica de crudo de EE. UU. marca su nivel más bajo en 44 años",
+   "summary": "El inventario de la Reserva Estratégica de Petróleo (SPR) estadounidense cayó a 267,1 millones de barriles tras drenar 3,4 millones en la última semana, alcanzando su mínimo desde agosto de 1982. Paralelamente, las aduanas chinas reportaron que sus importaciones de crudo repuntaron en noviembre a 12,24 millones de barriles diarios para almacenamiento.",
+   "region": "América del Norte / Asia",
+   "importance": 4,
+   "source": "Antigua News / U.S. Department of Energy"
+  },
+  {
+   "title": "Volatilidad en Wall Street tras desplome del sector tecnológico y freno corporativo",
+   "summary": "Los índices bursátiles estadounidenses operaron con fuertes oscilaciones tras dos jornadas consecutivas de caídas, arrastrados por la incertidumbre en el sector de semiconductores tras el retraso del informe 10-Q de Nvidia. Además, las acciones de Tesla retrocedieron de nuevo tras darse por canceladas formalmente las conversaciones de fusión con SpaceX.",
+   "region": "Estados Unidos",
+   "importance": 3,
+   "source": "Associated Press"
+  },
+  {
+   "title": "El rendimiento del bono del Tesoro estadounidense a 10 años presiona la barrera del 5,00%",
+   "summary": "El rendimiento de la deuda pública de EE. UU. a diez años se mantuvo en el entorno del 4,99%-5,01%, reflejando la cautela de los operadores previa al dictamen de la Fed y la subasta del Tesoro. Los inversores moderaron sus compras defensivas ante el temor de tipos de interés altos prolongados durante 2027.",
+   "region": "Estados Unidos / Global",
+   "importance": 3,
+   "source": "Trading Economics"
+  }
+ ],
+ "ai": [],
+ "markets": {
+  "brent": 89.89,
+  "wti": 81.59,
+  "ttf": 75.56,
+  "us10y": 5.01
+ },
+ "tension": 78,
+ "sources": [
+  {
+   "title": "cnn.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5TkC4UN5avH9AnRB9xTNgYV5XyiVkkwD0i3YBdBWWI-4rXB64lgacMUbebVS9g30Ua-G24JVlva0BeSh9xSkmteqoauGfmDXI1SqPr1IYFsX-jgv80IaOxXzCYh6nxj_r1S_boSgzv7wR7jt89Q2sMaMg7CBBTEv4p4De87F2WHRn0w=="
+  },
+  {
+   "title": "10things.news",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd9VyrE0mU5r-MHRlxoqWi3X7oqsi0xiidqqin1W4ZVGkEyJCbSK8aOj7JCvFGPJnzNogwSgMl54EyqbWkaS9MKAj7ioJDRNISZA9FwfbyWXNXfa6Uu5T6No-D-z8DkWzU4yxfoeYdXGj9sXA82YQaPecEURs86wo="
+  },
+  {
+   "title": "xtb.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjJSgOafzqglPixdH9_VwivuMUxL9SucF9MC7PoTOtX4QtgjRlJz5zSl43l5ZPJcjnl0pw8syPlg3JsdzNiEC2PQvZSqHuMQCGDXMLxcOwIkztPb0q_nW_Ksk_txbkftZzVJto5GOaqmC9S8zbt3rUxrrQntR0Rp_5fGM9UeiyfU86fGDhu88fIlzWNhM="
+  },
+  {
+   "title": "nationthailand.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL1htg333XJq1euJR3STqnCaHXN_oGIsnlZqoVnRt-dcBmjX521CdfdMstO-XpDZTgpMih27I3PxidPnpqPzTT3FrrcmwMfcPlknPugH6hg4Pf906AijwF74Pv7MsSUssfVsDNCVglkw=="
+  },
+  {
+   "title": "ttnews.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESf7AO9jwJniLhuEA9XZun86fqOEKzTBXcRhFRtQ6yp-n5aitOq9b4DNcgzIGfS66hRhlA1SIgsMHP9FtRjwO639ZuiE3D7FdhIqjvibBzmsToftIY3ZwVms2bb1FHBo8g0FbmnxKYt4t4fD-jC6cw"
+  },
+  {
+   "title": "barchart.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBLfdgMfEZH0MZQbAdpgixSfiAsaneTQh6LziWsSSPt5DUtbmGBDJxaIiBZjFTzWLlA_UFBjZXDitmzlVO7N0F-tMhcg-_on2RQfIC8tcFkXSR4i2J4AUr-YgwyS0NEQoAVvY5idF0eIn3jzyDJkDqEBaaV5ltGkjRYU3ctsq1rqktI1nNCSyp0dc-6KqIAcTio30u_Bot"
+  },
+  {
+   "title": "cbsnews.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_ZNIryEJd1Ar1RzYT1zEgPf_OB6lxxM63VK0oKfUqBRkukfphOY-Ho9kTkSuKCUlEY5PDfn-ihN8QF_kMmRIWBJ0bpmGFDSCEzwnPkv1po1jGFTwWnmePY8ieLTq9JE5INqOn2IdWNL0b9Vc5ws7e7ueGByOaHZexObNd72X_"
+  },
+  {
+   "title": "foxbusiness.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG74e7rU3XVQQjN5zb2SUhNl-BleQn7B9BgtWKmZPrD1BclN8SYiW-qZd64qAeHojESknPmWKdXJQPvqJcwNRMHn0RcnlOt-C2XowWZR3lcnXKj5J_k52ceSPmMysw6ea0zJyNDlO_s83j91Knwzy7wXT4-IQLSH_mrU-6PwJiMaiDUA-CZP_FeSCzwRiXyBFY="
+  },
+  {
+   "title": "chase.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZZWxuMdBXEn0XyKTBgeUpwA8dpfrwHJ8TtXeBBGto9CyN2TscJ6XX_LBA4mwUyGyV_3p1XkzeZI40bqL0zfxPE4o8Px_Vu5DTf9nK_NcRPspAhWNcfS0oK9ZDeU9l4v0CfrZd1wwPaL9T3ExQWEPnwWuN7jx36dEXrzfMNZ2OeFdR6gn65VwyhEA_B-3SepyrCVxs7iR79OaTInP5p0w9uGjndx4gBHATjMNqfh0a2Ba8Jy7c-Vjjt8DU6yEIUnKe"
+  },
+  {
+   "title": "fdd.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsnVwtMKImsidz0jGrEIT2agl9hFLJqc9b5vENfFwojXK15LAlOJOnSNc8gvV1rv-3YgttEQVo6Q_o7oZ9qL-ZBOUZR18YlSGqIquuMQcxrGdVkrnD989YImFqcJifZgkCYSywYpAxKbyJ"
+  },
+  {
+   "title": "antigua.news",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYusK3BXpXMSfMcjaekrFwGPBUQ1v9at2lqt4-14jzbYEknuiwwYsAU6Qgut5TUjTnMb8z1vswGtfA23XoX1rXWYB3KKs8IXVjbyE_EiIRbz3z0qBbf1Z2Y3beJfO3Q2Pt0ARhg6pez0OFC64W625WZWySsflAGCVwgv_47dtbROwEf2YejK52Se3_M1zBdbh82Xs6Sw=="
+  },
+  {
+   "title": "kiplinger.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMr3vUBrlKYSO4HFRTlPax_0A-qEKxE34g64Uh3IcEqEyOoWbYw4GbvcAHYYJoVyOSC_fz5ZuKV5frYpR7iMbNhodiO2F0zd7ujKWy6jw8-gbVTqajz3vJKPrFElxEYIiIk7y2prvUICSn6FSGdEoW2P__g50ul6k6YmemR1rmwK-Y0283zbksRDXufLWV8Q=="
+  },
+  {
+   "title": "investing.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpzNVvLrVVZ1lIIQ77YOhXaBuEJXBHG6zd_pLmJHpiWu_7n-Wf1HcNkUP26CzRI3sRLFjL-ILEu-37V7umgiMvH2UqBoEPY1N3h8wB85Fyh6S0asYOUFGzpVQnALhX8YuaOMDCdV8YRzcEuvun9F_kvnnbSGYQgoX6KjkbUFyNMQfP0hB1svb75EcR2fEBRNxEuDTl0fPSJnl1S32GpBAHgvWnyc8pYhIRRkSFk25u"
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj0DqoyjxwMYlNUzA99aIs7w7hibIvkyImNnB3KIc2JmC8Qnu4Umsmn6lgySm7bx1y2LM-tF6jra3X83SNkJeW12wfhO2NFDlnIWo1ukIa7LX1NjRNPjrcQVkXb3zGpqJ_IA6K2Uh9trQfmFeB5JfaaaVXi4IR"
+  },
+  {
+   "title": "washingtonpost.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr6DdQo_MoItfLfg3jIvxfaArJAQVPr4VXgthN0_lwWRzTQ-KU_H0dAuMJWSzPX6dPrk1wRybgf4ZhxVViMBwTtcBGwYDOFl4mMo9pTfnl9J3tH-bjjRC80XK9Is5zfCzVRgsIV4oaequkhc6DR3KzANB6tYLXB4JQECof0JfgpNlM3SU_74u0vTiWRVPG-VmDufB1dah7s1qJtB11m9br6h5StPDz3YAR9W5lVeRkRQbcDSSB4DB2cQAiwCku-ltlXmBD7X2H"
+  },
+  {
+   "title": "gvwire.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5SgyWTWNCYRqCBqBgvjW4Mc4OaRpDOlod_3NDlywHkWo05ITpXhmeuGf0tmQIh7Df7Wc_41E8UBmvhyP8FPg03GbMl1rEKpyi6cQiyY8zLOBvUX3BoBtvFUUNJyFotTx4_PV5SjPzrMmlmKFYIOp2ViKu0BW93ujiVVHkTBRllMyMaxSynnMnK5TEu4DWMX5yD7vsAowE"
+  },
+  {
+   "title": "cio.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRcADeknUiNvtvgkHeTAJ5cG7UREQBhe9Y5xLa2aYyxcbfmlymUGZmc3QuVpnoTbpPvhtcPBgDtIw5yUvgoCz9GyJqrcAPQfvmD-Rp-Ukv51iudJl2gDwj30Kt8QIXpJT3H4SX4bLkQYYQZCU9JlJxPqDBuA03alLZA2lM9st2He2A5fGw8yHiVVIoMb8gb3GHU0ZyZv1-1i8Dwtj6wu7Gk18sSiw4i0iKFhRWLupOo8jo7TPe"
+  },
+  {
+   "title": "energynow.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO7xRMcJeisvY7czf7OfNyrRQIB1Jnpk1qhoCjisEN0Ate1dueOhubr0-bhEclxk2wDxLZNAjUQsovDoJR9_6mVWQ8ZtFfmV1HwyerVb1GTfLvH8Thh2rwA-b68jlQv87VweklniDDjfaMICb3S1nqC_1DnSLqAXMUMcuPT-E5ePSwRbtITa7CLzRB67EOsP4pNoxX-pAOP-vzrW8y_eXk4JeWZ3EcT80H2HmMYsqXKiZTD1eytZ-4xyFS4LJghG86LHg="
+  },
+  {
+   "title": "investing.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKCMPzVrawmUGyAuJDwN3sbVkraCXloVUN1aTIdi0nc74vDOzQQFQfx2TbkeLoNhOzAY-rH4llarptlOUvafTb9CpVx0gPBWmzK-ZYm0YTjy4tAVGo1Q9iJmWmwAJjDj9kewFbpBtYj1vQa3X-e016A2m-ZTegubKJJiWyCUlMjcCVhIA="
+  },
+  {
+   "title": "tradingeconomics.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPhmaX2wYXMFoSnusmGie1ESrIiFIepzefbbL3DzU7B0Zx6n--rXUltyj4alNJhCHzoenuUZk3R73qt6YS_44m1owHiEjq4C4J6GKp1hwPARpwZ5tC8DmjZaxYiOlTu7JzlHvws7nLOTtgjw=="
+  }
+ ]
+}
